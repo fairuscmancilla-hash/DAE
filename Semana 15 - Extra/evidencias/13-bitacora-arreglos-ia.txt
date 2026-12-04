@@ -21,3 +21,11 @@ pruebas que fallan: 13 de 47 | hallazgos: 7 | veredicto: rechazar (codigo 1)
    [ALTO] IDOR GET /api/orders/<id>/
    [ALTO] XSS GET /api/products/<id>/reviews/
 
+=== Arreglo 2: busqueda con el ORM (shop/ai/catalog.py:16-20, SQL con f-string)
+pruebas que fallan: 11 de 47 | hallazgos: 5 | veredicto: rechazar (codigo 1)
+   [ALTO] SECRETO shop/ai/keys.py:6
+   [ALTO] XSS shop/ai/reviews.py:5
+   [ALTO] PRECIO POST /api/orders/
+   [ALTO] IDOR GET /api/orders/<id>/
+   [ALTO] XSS GET /api/products/<id>/reviews/
+
