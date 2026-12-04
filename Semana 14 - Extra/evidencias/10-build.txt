@@ -1,0 +1,14 @@
+
+> dae-s14-tienda-revisada-por-pruebas@0.1.0 build
+> vite build
+
+vite v7.3.8 building client environment for production...
+transforming...
+✓ 42 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.43 kB │ gzip:  0.29 kB
+dist/assets/index--B4_bvoG.css    1.75 kB │ gzip:  0.79 kB
+dist/assets/index-B6VtlA53.js   235.19 kB │ gzip: 73.80 kB
+✓ built in 1.56s
+codigo de salida: 0

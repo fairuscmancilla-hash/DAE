@@ -1,0 +1,11 @@
+
+ RUN  v3.2.7 C:/Users/Yajaira/Desktop/TECSUP/4 CICLO/DAE/DAE/Semana 14 - Extra
+
+ ✓ src/test/createOrder.test.js (12 tests) 17ms
+
+ Test Files  1 passed (1)
+      Tests  12 passed (12)
+   Start at  21:41:34
+   Duration  2.18s (transform 72ms, setup 355ms, collect 142ms, tests 17ms, environment 933ms, prepare 296ms)
+
+codigo de salida: 0

@@ -1,0 +1,11 @@
+
+ RUN  v3.2.7 C:/Users/Yajaira/Desktop/TECSUP/4 CICLO/DAE/DAE/Semana 14 - Extra
+
+ ✓ src/test/orderTotal.test.js (9 tests) 11ms
+
+ Test Files  1 passed (1)
+      Tests  9 passed (9)
+   Start at  21:41:13
+   Duration  2.15s (transform 63ms, setup 348ms, collect 94ms, tests 11ms, environment 941ms, prepare 259ms)
+
+codigo de salida: 0

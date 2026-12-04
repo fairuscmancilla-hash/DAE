@@ -1,0 +1,6 @@
+precio y total inventados (monitor a S/ 0.01)
+  -> creado PED-0001: total 59900, lineas [{"productId":5,"name":"Monitor 24 pulgadas","qty":1,"unitPrice":59900}]
+cantidad inventada (50 parlantes, hay 1)
+  -> Pedido inválido: [{"field":"lines[0]","code":"stock"}]
+cantidad negativa para restar dinero
+  -> Pedido inválido: [{"field":"lines[1]","code":"cantidad"}]

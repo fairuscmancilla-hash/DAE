@@ -1,0 +1,15 @@
+> npm run validar -- pedidos/cantidad-mal.json --origen ai
+Error interno al calcular el total: Producto desconocido: 42
+codigo de salida: 2
+
+> npm run validar -- pedidos/precio-alterado.json --origen ai --json
+{
+  "valid": true,
+  "errors": [],
+  "totals": {
+    "subtotal": 1,
+    "shipping": 1000,
+    "total": 1001
+  }
+}
+codigo de salida: 0

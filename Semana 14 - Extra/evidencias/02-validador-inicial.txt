@@ -1,0 +1,16 @@
+> npm run validar -- pedidos/ok.json
+OK pedido válido: 1 línea(s), total S/ 0.00 (envío S/ 0.00)
+codigo de salida: 0
+
+> npm run validar -- pedidos/email-malo.json
+OK pedido válido: 1 línea(s), total S/ 0.00 (envío S/ 0.00)
+codigo de salida: 0
+
+> npm run validar -- pedidos/cantidad-mal.json
+OK pedido válido: 2 línea(s), total S/ 0.00 (envío S/ 0.00)
+codigo de salida: 0
+
+> npm run validar -- pedidos/precio-alterado.json
+OK pedido válido: 1 línea(s), total S/ 0.00 (envío S/ 0.00)
+codigo de salida: 0
+

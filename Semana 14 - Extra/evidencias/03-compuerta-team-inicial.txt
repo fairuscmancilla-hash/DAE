@@ -1,0 +1,9 @@
+Compuerta: tus módulos (origen team)
+  pruebas     pasan  18   fallan  80
+  pedidos     0 de 4 como se esperaba
+              ok.json: estado undefined; debía ser "creado"
+              email-malo.json: lo creó (cobra undefined); debía rechazarlo
+              cantidad-mal.json: lo creó (cobra undefined); debía rechazarlo
+              precio-alterado.json: estado undefined; debía ser "creado"
+  veredicto   RECHAZAR (código de salida 1)
+codigo de salida: 1

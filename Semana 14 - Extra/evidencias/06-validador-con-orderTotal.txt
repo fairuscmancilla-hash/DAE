@@ -1,0 +1,30 @@
+> npm run validar -- pedidos/ok.json
+OK pedido válido: 1 línea(s), total S/ 128.00 (envío S/ 10.00)
+codigo de salida: 0
+
+> npm run validar -- pedidos/email-malo.json
+ERROR pedido inválido: 1 problema(s)
+  - email: email
+codigo de salida: 1
+
+> npm run validar -- pedidos/cantidad-mal.json
+ERROR pedido inválido: 2 problema(s)
+  - lines[0]: stock
+  - lines[1]: producto
+codigo de salida: 1
+
+> npm run validar -- pedidos/precio-alterado.json
+OK pedido válido: 1 línea(s), total S/ 599.00 (envío S/ 0.00)
+codigo de salida: 0
+
+> npm run validar -- pedidos/precio-alterado.json --json
+{
+  "valid": true,
+  "errors": [],
+  "totals": {
+    "subtotal": 59900,
+    "shipping": 0,
+    "total": 59900
+  }
+}
+codigo de salida: 0

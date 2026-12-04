@@ -1,0 +1,11 @@
+
+ RUN  v3.2.7 C:/Users/Yajaira/Desktop/TECSUP/4 CICLO/DAE/DAE/Semana 14 - Extra
+
+ ✓ src/test/validateOrder.test.js (25 tests) 13ms
+
+ Test Files  1 passed (1)
+      Tests  25 passed (25)
+   Start at  21:40:57
+   Duration  2.06s (transform 58ms, setup 346ms, collect 83ms, tests 13ms, environment 923ms, prepare 266ms)
+
+codigo de salida: 0
