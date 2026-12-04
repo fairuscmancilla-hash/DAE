@@ -1,8 +1,8 @@
 """TU catálogo (tarea 1). Hoy todo está cerrado: ni siquiera se puede leer sin identificarse."""
 from decimal import Decimal, InvalidOperation
 
+from django.db.models import Q
 from rest_framework import permissions, status
-from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
@@ -15,19 +15,27 @@ class IsStaffOrReadOnly(permissions.BasePermission):
     solo un usuario autenticado con is_staff. Cuidado con request.user cuando no hay sesión."""
 
     def has_permission(self, request, view):
-        raise NotImplementedError("TODO 1a: IsStaffOrReadOnly")
+        if request.method in permissions.SAFE_METHODS:
+            return True
+        user = request.user
+        # AnonymousUser has is_authenticated == False, so no attribute error without a session.
+        return bool(user and user.is_authenticated and user.is_staff)
 
 
 def search_products(q):
-    """TODO 1b: productos a la VENTA (is_active) cuyo nombre o descripción contiene `q`
-    (sin distinguir mayúsculas). Si `q` viene vacío, todos los activos, ordenados por id.
-    Usa el ORM (filter, Q): nada de armar SQL con texto."""
-    raise NotImplementedError("TODO 1b: search_products")
+    """Products on sale whose name or description contains `q` (case-insensitive), by id.
+
+    The ORM turns `q` into a query parameter: quotes or SQL keywords in it are just text.
+    """
+    products = Product.objects.filter(is_active=True)
+    text = str(q or "").strip()
+    if text:
+        products = products.filter(Q(name__icontains=text) | Q(description__icontains=text))
+    return products.order_by("id")
 
 
 class ProductListCreateView(APIView):
-    # TODO 1a: cambia esto por el permiso que escribiste arriba (en vez de cerrar todo).
-    permission_classes = [IsAuthenticated]
+    permission_classes = [IsStaffOrReadOnly]
 
     def get(self, request):
         return Response([product_dict(p) for p in search_products(request.query_params.get("q", ""))])

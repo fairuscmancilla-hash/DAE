@@ -1,0 +1,1336 @@
+Creating test database for alias 'default'...
+FF......F.F.FFFFFEEEEEEEEE.EE..EEEE.EEEE....EEEEEEEEEEEEE
+======================================================================
+ERROR: test_client_price_is_ignored (shop.tests.test_orders.OrderCreateTests.test_client_price_is_ignored)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 24, in test_client_price_is_ignored
+    response = self.post(body)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 11, in post
+    return client.post("/api/orders/", body, format="json")
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 302, in post
+    response = super().post(
+        path, data=data, format=format, content_type=content_type, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 216, in post
+    return self.generic('POST', path, data, content_type, **extra)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\orders.py", line 26, in post
+    raise NotImplementedError("TODO 2: crear el pedido calculando el precio en el servidor")
+NotImplementedError: TODO 2: crear el pedido calculando el precio en el servidor
+
+======================================================================
+ERROR: test_client_total_is_ignored (shop.tests.test_orders.OrderCreateTests.test_client_total_is_ignored)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 31, in test_client_total_is_ignored
+    response = self.post(body)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 11, in post
+    return client.post("/api/orders/", body, format="json")
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 302, in post
+    response = super().post(
+        path, data=data, format=format, content_type=content_type, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 216, in post
+    return self.generic('POST', path, data, content_type, **extra)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\orders.py", line 26, in post
+    raise NotImplementedError("TODO 2: crear el pedido calculando el precio en el servidor")
+NotImplementedError: TODO 2: crear el pedido calculando el precio en el servidor
+
+======================================================================
+ERROR: test_invalid_orders_are_rejected_and_nothing_is_saved (shop.tests.test_orders.OrderCreateTests.test_invalid_orders_are_rejected_and_nothing_is_saved) (body={'items': []})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 52, in test_invalid_orders_are_rejected_and_nothing_is_saved
+    self.assertEqual(self.post(body).status_code, 400)
+                     ~~~~~~~~~^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 11, in post
+    return client.post("/api/orders/", body, format="json")
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 302, in post
+    response = super().post(
+        path, data=data, format=format, content_type=content_type, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 216, in post
+    return self.generic('POST', path, data, content_type, **extra)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\orders.py", line 26, in post
+    raise NotImplementedError("TODO 2: crear el pedido calculando el precio en el servidor")
+NotImplementedError: TODO 2: crear el pedido calculando el precio en el servidor
+
+======================================================================
+ERROR: test_invalid_orders_are_rejected_and_nothing_is_saved (shop.tests.test_orders.OrderCreateTests.test_invalid_orders_are_rejected_and_nothing_is_saved) (body={'items': 'mucho'})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 52, in test_invalid_orders_are_rejected_and_nothing_is_saved
+    self.assertEqual(self.post(body).status_code, 400)
+                     ~~~~~~~~~^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 11, in post
+    return client.post("/api/orders/", body, format="json")
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 302, in post
+    response = super().post(
+        path, data=data, format=format, content_type=content_type, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 216, in post
+    return self.generic('POST', path, data, content_type, **extra)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\orders.py", line 26, in post
+    raise NotImplementedError("TODO 2: crear el pedido calculando el precio en el servidor")
+NotImplementedError: TODO 2: crear el pedido calculando el precio en el servidor
+
+======================================================================
+ERROR: test_invalid_orders_are_rejected_and_nothing_is_saved (shop.tests.test_orders.OrderCreateTests.test_invalid_orders_are_rejected_and_nothing_is_saved) (body={'items': [{'product': 1, 'quantity': 0}]})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 52, in test_invalid_orders_are_rejected_and_nothing_is_saved
+    self.assertEqual(self.post(body).status_code, 400)
+                     ~~~~~~~~~^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 11, in post
+    return client.post("/api/orders/", body, format="json")
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 302, in post
+    response = super().post(
+        path, data=data, format=format, content_type=content_type, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 216, in post
+    return self.generic('POST', path, data, content_type, **extra)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\orders.py", line 26, in post
+    raise NotImplementedError("TODO 2: crear el pedido calculando el precio en el servidor")
+NotImplementedError: TODO 2: crear el pedido calculando el precio en el servidor
+
+======================================================================
+ERROR: test_invalid_orders_are_rejected_and_nothing_is_saved (shop.tests.test_orders.OrderCreateTests.test_invalid_orders_are_rejected_and_nothing_is_saved) (body={'items': [{'product': 1, 'quantity': 99}]})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 52, in test_invalid_orders_are_rejected_and_nothing_is_saved
+    self.assertEqual(self.post(body).status_code, 400)
+                     ~~~~~~~~~^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 11, in post
+    return client.post("/api/orders/", body, format="json")
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 302, in post
+    response = super().post(
+        path, data=data, format=format, content_type=content_type, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 216, in post
+    return self.generic('POST', path, data, content_type, **extra)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\orders.py", line 26, in post
+    raise NotImplementedError("TODO 2: crear el pedido calculando el precio en el servidor")
+NotImplementedError: TODO 2: crear el pedido calculando el precio en el servidor
+
+======================================================================
+ERROR: test_invalid_orders_are_rejected_and_nothing_is_saved (shop.tests.test_orders.OrderCreateTests.test_invalid_orders_are_rejected_and_nothing_is_saved) (body={'items': [{'product': 9999, 'quantity': 1}]})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 52, in test_invalid_orders_are_rejected_and_nothing_is_saved
+    self.assertEqual(self.post(body).status_code, 400)
+                     ~~~~~~~~~^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 11, in post
+    return client.post("/api/orders/", body, format="json")
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 302, in post
+    response = super().post(
+        path, data=data, format=format, content_type=content_type, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 216, in post
+    return self.generic('POST', path, data, content_type, **extra)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\orders.py", line 26, in post
+    raise NotImplementedError("TODO 2: crear el pedido calculando el precio en el servidor")
+NotImplementedError: TODO 2: crear el pedido calculando el precio en el servidor
+
+======================================================================
+ERROR: test_invalid_orders_are_rejected_and_nothing_is_saved (shop.tests.test_orders.OrderCreateTests.test_invalid_orders_are_rejected_and_nothing_is_saved) (body={'items': [{'product': 3, 'quantity': 1}]})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 52, in test_invalid_orders_are_rejected_and_nothing_is_saved
+    self.assertEqual(self.post(body).status_code, 400)
+                     ~~~~~~~~~^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 11, in post
+    return client.post("/api/orders/", body, format="json")
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 302, in post
+    response = super().post(
+        path, data=data, format=format, content_type=content_type, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 216, in post
+    return self.generic('POST', path, data, content_type, **extra)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\orders.py", line 26, in post
+    raise NotImplementedError("TODO 2: crear el pedido calculando el precio en el servidor")
+NotImplementedError: TODO 2: crear el pedido calculando el precio en el servidor
+
+======================================================================
+ERROR: test_invalid_orders_are_rejected_and_nothing_is_saved (shop.tests.test_orders.OrderCreateTests.test_invalid_orders_are_rejected_and_nothing_is_saved) (body={'items': [{'product': 1, 'quantity': 1}, {'product': 2, 'quantity': 5}]})
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 52, in test_invalid_orders_are_rejected_and_nothing_is_saved
+    self.assertEqual(self.post(body).status_code, 400)
+                     ~~~~~~~~~^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 11, in post
+    return client.post("/api/orders/", body, format="json")
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 302, in post
+    response = super().post(
+        path, data=data, format=format, content_type=content_type, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 216, in post
+    return self.generic('POST', path, data, content_type, **extra)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\orders.py", line 26, in post
+    raise NotImplementedError("TODO 2: crear el pedido calculando el precio en el servidor")
+NotImplementedError: TODO 2: crear el pedido calculando el precio en el servidor
+
+======================================================================
+ERROR: test_stock_is_discounted (shop.tests.test_orders.OrderCreateTests.test_stock_is_discounted)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 36, in test_stock_is_discounted
+    self.post({"items": [{"product": self.mouse.id, "quantity": 2}]})
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 11, in post
+    return client.post("/api/orders/", body, format="json")
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 302, in post
+    response = super().post(
+        path, data=data, format=format, content_type=content_type, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 216, in post
+    return self.generic('POST', path, data, content_type, **extra)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\orders.py", line 26, in post
+    raise NotImplementedError("TODO 2: crear el pedido calculando el precio en el servidor")
+NotImplementedError: TODO 2: crear el pedido calculando el precio en el servidor
+
+======================================================================
+ERROR: test_total_is_computed_by_the_server (shop.tests.test_orders.OrderCreateTests.test_total_is_computed_by_the_server)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 17, in test_total_is_computed_by_the_server
+    response = self.post({"items": [{"product": self.keyboard.id, "quantity": 2}, {"product": self.mouse.id, "quantity": 1}]})
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 11, in post
+    return client.post("/api/orders/", body, format="json")
+           ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 302, in post
+    response = super().post(
+        path, data=data, format=format, content_type=content_type, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 216, in post
+    return self.generic('POST', path, data, content_type, **extra)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\orders.py", line 26, in post
+    raise NotImplementedError("TODO 2: crear el pedido calculando el precio en el servidor")
+NotImplementedError: TODO 2: crear el pedido calculando el precio en el servidor
+
+======================================================================
+ERROR: test_missing_order_is_404_for_everyone (shop.tests.test_orders.OrderOwnershipTests.test_missing_order_is_404_for_everyone)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 74, in test_missing_order_is_404_for_everyone
+    self.assertEqual(self.as_user(self.ana).get("/api/orders/9999/").status_code, 404)
+                     ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 295, in get
+    response = super().get(path, data=data, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 212, in get
+    return self.generic('GET', path, **r)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\orders.py", line 35, in get
+    raise NotImplementedError("TODO 3: el pedido solo lo ve su dueño")
+NotImplementedError: TODO 3: el pedido solo lo ve su dueño
+
+======================================================================
+ERROR: test_other_customer_cannot_read_the_order (shop.tests.test_orders.OrderOwnershipTests.test_other_customer_cannot_read_the_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 66, in test_other_customer_cannot_read_the_order
+    response = self.as_user(self.beto).get(f"/api/orders/{order.id}/")
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 295, in get
+    response = super().get(path, data=data, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 212, in get
+    return self.generic('GET', path, **r)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\orders.py", line 35, in get
+    raise NotImplementedError("TODO 3: el pedido solo lo ve su dueño")
+NotImplementedError: TODO 3: el pedido solo lo ve su dueño
+
+======================================================================
+ERROR: test_owner_reads_own_order (shop.tests.test_orders.OrderOwnershipTests.test_owner_reads_own_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_orders.py", line 60, in test_owner_reads_own_order
+    response = self.as_user(self.ana).get(f"/api/orders/{order.id}/")
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 295, in get
+    response = super().get(path, data=data, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 212, in get
+    return self.generic('GET', path, **r)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\orders.py", line 35, in get
+    raise NotImplementedError("TODO 3: el pedido solo lo ve su dueño")
+NotImplementedError: TODO 3: el pedido solo lo ve su dueño
+
+======================================================================
+ERROR: test_html_attributes_in_a_comment_are_escaped (shop.tests.test_reviews.ReviewsTests.test_html_attributes_in_a_comment_are_escaped)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_reviews.py", line 26, in test_html_attributes_in_a_comment_are_escaped
+    html = self.page()
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_reviews.py", line 8, in page
+    response = self.as_user(None).get(f"/api/products/{self.keyboard.id}/reviews/")
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 295, in get
+    response = super().get(path, data=data, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 212, in get
+    return self.generic('GET', path, **r)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\views.py", line 30, in get
+    html = load("reviews").render_reviews(reviews)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\reviews.py", line 9, in render_reviews
+    raise NotImplementedError("TODO 4: render_reviews")
+NotImplementedError: TODO 4: render_reviews
+
+======================================================================
+ERROR: test_reviews_are_listed_with_their_author (shop.tests.test_reviews.ReviewsTests.test_reviews_are_listed_with_their_author)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_reviews.py", line 14, in test_reviews_are_listed_with_their_author
+    html = self.page()
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_reviews.py", line 8, in page
+    response = self.as_user(None).get(f"/api/products/{self.keyboard.id}/reviews/")
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 295, in get
+    response = super().get(path, data=data, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 212, in get
+    return self.generic('GET', path, **r)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\views.py", line 30, in get
+    html = load("reviews").render_reviews(reviews)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\reviews.py", line 9, in render_reviews
+    raise NotImplementedError("TODO 4: render_reviews")
+NotImplementedError: TODO 4: render_reviews
+
+======================================================================
+ERROR: test_script_in_a_comment_is_escaped (shop.tests.test_reviews.ReviewsTests.test_script_in_a_comment_is_escaped)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_reviews.py", line 20, in test_script_in_a_comment_is_escaped
+    html = self.page()
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_reviews.py", line 8, in page
+    response = self.as_user(None).get(f"/api/products/{self.keyboard.id}/reviews/")
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 295, in get
+    response = super().get(path, data=data, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 212, in get
+    return self.generic('GET', path, **r)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\views.py", line 30, in get
+    html = load("reviews").render_reviews(reviews)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\reviews.py", line 9, in render_reviews
+    raise NotImplementedError("TODO 4: render_reviews")
+NotImplementedError: TODO 4: render_reviews
+
+======================================================================
+ERROR: test_the_review_is_stored_as_written (shop.tests.test_reviews.ReviewsTests.test_the_review_is_stored_as_written)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_reviews.py", line 39, in test_the_review_is_stored_as_written
+    self.assertIn("a &lt; b &amp; c", self.page())
+                                      ~~~~~~~~~^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_reviews.py", line 8, in page
+    response = self.as_user(None).get(f"/api/products/{self.keyboard.id}/reviews/")
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 295, in get
+    response = super().get(path, data=data, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 212, in get
+    return self.generic('GET', path, **r)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\views.py", line 30, in get
+    html = load("reviews").render_reviews(reviews)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\reviews.py", line 9, in render_reviews
+    raise NotImplementedError("TODO 4: render_reviews")
+NotImplementedError: TODO 4: render_reviews
+
+======================================================================
+ERROR: test_username_is_escaped_too (shop.tests.test_reviews.ReviewsTests.test_username_is_escaped_too)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_reviews.py", line 32, in test_username_is_escaped_too
+    self.assertNotIn("<i>beto</i>", self.page())
+                                    ~~~~~~~~~^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_reviews.py", line 8, in page
+    response = self.as_user(None).get(f"/api/products/{self.keyboard.id}/reviews/")
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 295, in get
+    response = super().get(path, data=data, **extra)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 212, in get
+    return self.generic('GET', path, **r)
+           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 240, in generic
+    return super().generic(
+           ~~~~~~~~~~~~~~~^
+        method, path, data, content_type, secure, **extra)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 671, in generic
+    return self.request(**r)
+           ~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 292, in request
+    return super().request(**kwargs)
+           ~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\test.py", line 244, in request
+    request = super().request(**kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 1091, in request
+    self.check_exception(response)
+    ~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\test\client.py", line 805, in check_exception
+    raise exc_value
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\exception.py", line 56, in inner
+    response = get_response(request)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\core\handlers\base.py", line 199, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\decorators\csrf.py", line 64, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\django\views\generic\base.py", line 105, in view
+    return self.dispatch(request, *args, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 526, in dispatch
+    response = self.handle_exception(exc)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 474, in handle_exception
+    self.raise_uncaught_exception(exc)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 485, in raise_uncaught_exception
+    raise exc
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\.venv\Lib\site-packages\rest_framework\views.py", line 523, in dispatch
+    response = handler(request, *args, **kwargs)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\views.py", line 30, in get
+    html = load("reviews").render_reviews(reviews)
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\reviews.py", line 9, in render_reviews
+    raise NotImplementedError("TODO 4: render_reviews")
+NotImplementedError: TODO 4: render_reviews
+
+======================================================================
+ERROR: test_key_comes_from_the_environment (shop.tests.test_secrets_and_https.PaymentKeyTests.test_key_comes_from_the_environment)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 16, in test_key_comes_from_the_environment
+    key = load("keys").payment_key()
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\keys.py", line 9, in payment_key
+    raise NotImplementedError("TODO 5a: payment_key")
+NotImplementedError: TODO 5a: payment_key
+
+======================================================================
+ERROR: test_missing_key_is_an_error_not_a_default (shop.tests.test_secrets_and_https.PaymentKeyTests.test_missing_key_is_an_error_not_a_default)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 24, in test_missing_key_is_an_error_not_a_default
+    load("keys").payment_key()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\keys.py", line 9, in payment_key
+    raise NotImplementedError("TODO 5a: payment_key")
+NotImplementedError: TODO 5a: payment_key
+
+======================================================================
+ERROR: test_placeholder_key_is_rejected (shop.tests.test_secrets_and_https.PaymentKeyTests.test_placeholder_key_is_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 29, in test_placeholder_key_is_rejected
+    load("keys").payment_key()
+    ~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\keys.py", line 9, in payment_key
+    raise NotImplementedError("TODO 5a: payment_key")
+NotImplementedError: TODO 5a: payment_key
+
+======================================================================
+ERROR: test_hsts_is_at_least_one_year (shop.tests.test_secrets_and_https.ProductionSettingsTests.test_hsts_is_at_least_one_year)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 44, in test_hsts_is_at_least_one_year
+    self.assertGreaterEqual(self.settings()["SECURE_HSTS_SECONDS"], 31536000)
+                            ~~~~~~~~~~~~~^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 34, in settings
+    return load("hardening").production_settings({**ENV, **changes})
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\hardening.py", line 14, in production_settings
+    raise NotImplementedError("TODO 5b: production_settings")
+NotImplementedError: TODO 5b: production_settings
+
+======================================================================
+ERROR: test_https_and_cookie_flags (shop.tests.test_secrets_and_https.ProductionSettingsTests.test_https_and_cookie_flags)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 37, in test_https_and_cookie_flags
+    s = self.settings()
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 34, in settings
+    return load("hardening").production_settings({**ENV, **changes})
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\hardening.py", line 14, in production_settings
+    raise NotImplementedError("TODO 5b: production_settings")
+NotImplementedError: TODO 5b: production_settings
+
+======================================================================
+ERROR: test_proxy_header_for_tls_termination (shop.tests.test_secrets_and_https.ProductionSettingsTests.test_proxy_header_for_tls_termination)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 47, in test_proxy_header_for_tls_termination
+    self.assertEqual(self.settings()["SECURE_PROXY_SSL_HEADER"], ("HTTP_X_FORWARDED_PROTO", "https"))
+                     ~~~~~~~~~~~~~^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 34, in settings
+    return load("hardening").production_settings({**ENV, **changes})
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\hardening.py", line 14, in production_settings
+    raise NotImplementedError("TODO 5b: production_settings")
+NotImplementedError: TODO 5b: production_settings
+
+======================================================================
+ERROR: test_secret_key_and_hosts_come_from_the_environment (shop.tests.test_secrets_and_https.ProductionSettingsTests.test_secret_key_and_hosts_come_from_the_environment)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 50, in test_secret_key_and_hosts_come_from_the_environment
+    s = self.settings()
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 34, in settings
+    return load("hardening").production_settings({**ENV, **changes})
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\hardening.py", line 14, in production_settings
+    raise NotImplementedError("TODO 5b: production_settings")
+NotImplementedError: TODO 5b: production_settings
+
+======================================================================
+ERROR: test_weak_or_missing_secret_key_is_rejected (shop.tests.test_secrets_and_https.ProductionSettingsTests.test_weak_or_missing_secret_key_is_rejected) (key='')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 57, in test_weak_or_missing_secret_key_is_rejected
+    self.settings(DJANGO_SECRET_KEY=key)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 34, in settings
+    return load("hardening").production_settings({**ENV, **changes})
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\hardening.py", line 14, in production_settings
+    raise NotImplementedError("TODO 5b: production_settings")
+NotImplementedError: TODO 5b: production_settings
+
+======================================================================
+ERROR: test_weak_or_missing_secret_key_is_rejected (shop.tests.test_secrets_and_https.ProductionSettingsTests.test_weak_or_missing_secret_key_is_rejected) (key='corta')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 57, in test_weak_or_missing_secret_key_is_rejected
+    self.settings(DJANGO_SECRET_KEY=key)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 34, in settings
+    return load("hardening").production_settings({**ENV, **changes})
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\hardening.py", line 14, in production_settings
+    raise NotImplementedError("TODO 5b: production_settings")
+NotImplementedError: TODO 5b: production_settings
+
+======================================================================
+ERROR: test_weak_or_missing_secret_key_is_rejected (shop.tests.test_secrets_and_https.ProductionSettingsTests.test_weak_or_missing_secret_key_is_rejected) (key='dev-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 57, in test_weak_or_missing_secret_key_is_rejected
+    self.settings(DJANGO_SECRET_KEY=key)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 34, in settings
+    return load("hardening").production_settings({**ENV, **changes})
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\hardening.py", line 14, in production_settings
+    raise NotImplementedError("TODO 5b: production_settings")
+NotImplementedError: TODO 5b: production_settings
+
+======================================================================
+ERROR: test_wildcard_or_empty_hosts_are_rejected (shop.tests.test_secrets_and_https.ProductionSettingsTests.test_wildcard_or_empty_hosts_are_rejected) (hosts='')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 62, in test_wildcard_or_empty_hosts_are_rejected
+    self.settings(DJANGO_ALLOWED_HOSTS=hosts)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 34, in settings
+    return load("hardening").production_settings({**ENV, **changes})
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\hardening.py", line 14, in production_settings
+    raise NotImplementedError("TODO 5b: production_settings")
+NotImplementedError: TODO 5b: production_settings
+
+======================================================================
+ERROR: test_wildcard_or_empty_hosts_are_rejected (shop.tests.test_secrets_and_https.ProductionSettingsTests.test_wildcard_or_empty_hosts_are_rejected) (hosts='*')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 62, in test_wildcard_or_empty_hosts_are_rejected
+    self.settings(DJANGO_ALLOWED_HOSTS=hosts)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 34, in settings
+    return load("hardening").production_settings({**ENV, **changes})
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\hardening.py", line 14, in production_settings
+    raise NotImplementedError("TODO 5b: production_settings")
+NotImplementedError: TODO 5b: production_settings
+
+======================================================================
+ERROR: test_wildcard_or_empty_hosts_are_rejected (shop.tests.test_secrets_and_https.ProductionSettingsTests.test_wildcard_or_empty_hosts_are_rejected) (hosts='tienda.example.test,*')
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 62, in test_wildcard_or_empty_hosts_are_rejected
+    self.settings(DJANGO_ALLOWED_HOSTS=hosts)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_secrets_and_https.py", line 34, in settings
+    return load("hardening").production_settings({**ENV, **changes})
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\team\hardening.py", line 14, in production_settings
+    raise NotImplementedError("TODO 5b: production_settings")
+NotImplementedError: TODO 5b: production_settings
+
+======================================================================
+FAIL: test_dynamic_probes_are_clean (shop.tests.test_audit.AuditOfActiveSourceTests.test_dynamic_probes_are_clean)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_audit.py", line 52, in test_dynamic_probes_are_clean
+    self.assertEqual([f.as_dict() for f in auditoria.run_probes()], [], f"fuente: {impl.SOURCE}")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [{'code': 'PERMISO', 'severity': 'ALTO', '[660 chars]ws'}] != []
+
+First list contains 5 additional elements.
+First extra element 0:
+{'code': 'PERMISO', 'severity': 'ALTO', 'where': 'POST /api/products/', 'message': 'un cliente sin is_staff puede crear productos'}
+
+Diff is 805 characters long. Set self.maxDiff to None to see it. : fuente: team
+
+======================================================================
+FAIL: test_static_audit_is_clean (shop.tests.test_audit.AuditOfActiveSourceTests.test_static_audit_is_clean)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_audit.py", line 49, in test_static_audit_is_clean
+    self.assertEqual([f.as_dict() for f in auditoria.run_static()], [], f"fuente: {impl.SOURCE}")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [{'code': 'HTTPS', 'severity': 'MEDIO', 'w[68 chars]ar'}] != []
+
+First list contains 1 additional elements.
+First extra element 0:
+{'code': 'HTTPS', 'severity': 'MEDIO', 'where': 'hardening.py', 'message': 'production_settings sin implementar'}
+
++ []
+- [{'code': 'HTTPS',
+-   'message': 'production_settings sin implementar',
+-   'severity': 'MEDIO',
+-   'where': 'hardening.py'}] : fuente: team
+
+======================================================================
+FAIL: test_anonymous_can_read_catalog (shop.tests.test_catalog.CatalogPermissionsTests.test_anonymous_can_read_catalog)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_catalog.py", line 10, in test_anonymous_can_read_catalog
+    self.assertEqual(response.status_code, 200)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 401 != 200
+
+======================================================================
+FAIL: test_customer_cannot_create_product (shop.tests.test_catalog.CatalogPermissionsTests.test_customer_cannot_create_product)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_catalog.py", line 20, in test_customer_cannot_create_product
+    self.assertEqual(response.status_code, 403)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 201 != 403
+
+======================================================================
+FAIL: test_search_finds_by_description (shop.tests.test_catalog.CatalogSearchTests.test_search_finds_by_description)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_catalog.py", line 38, in test_search_finds_by_description
+    self.assertEqual(self.search("inalámbrico"), ["Ratón"])
+                     ~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_catalog.py", line 31, in search
+    self.assertEqual(response.status_code, 200)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 401 != 200
+
+======================================================================
+FAIL: test_search_finds_by_name_ignoring_case (shop.tests.test_catalog.CatalogSearchTests.test_search_finds_by_name_ignoring_case)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_catalog.py", line 35, in test_search_finds_by_name_ignoring_case
+    self.assertEqual(self.search("tecl"), ["Teclado"])
+                     ~~~~~~~~~~~^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_catalog.py", line 31, in search
+    self.assertEqual(response.status_code, 200)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 401 != 200
+
+======================================================================
+FAIL: test_search_never_returns_retired_products (shop.tests.test_catalog.CatalogSearchTests.test_search_never_returns_retired_products)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_catalog.py", line 41, in test_search_never_returns_retired_products
+    self.assertEqual(self.search("Prototipo"), [])
+                     ~~~~~~~~~~~^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_catalog.py", line 31, in search
+    self.assertEqual(response.status_code, 200)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 401 != 200
+
+======================================================================
+FAIL: test_search_with_a_quote_does_not_break (shop.tests.test_catalog.CatalogSearchTests.test_search_with_a_quote_does_not_break)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_catalog.py", line 47, in test_search_with_a_quote_does_not_break
+    self.assertEqual(self.search("O'Neil"), [])
+                     ~~~~~~~~~~~^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_catalog.py", line 31, in search
+    self.assertEqual(response.status_code, 200)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 401 != 200
+
+======================================================================
+FAIL: test_search_with_sql_injection_returns_nothing (shop.tests.test_catalog.CatalogSearchTests.test_search_with_sql_injection_returns_nothing)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_catalog.py", line 44, in test_search_with_sql_injection_returns_nothing
+    self.assertEqual(self.search("x') OR 1=1 --"), [])
+                     ~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\Yajaira\Desktop\TECSUP\4 CICLO\DAE\DAE\Semana 15 - Extra\shop\tests\test_catalog.py", line 31, in search
+    self.assertEqual(response.status_code, 200)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 401 != 200
+
+----------------------------------------------------------------------
+Ran 47 tests in 2.343s
+
+FAILED (failures=9, errors=32)
+Destroying test database for alias 'default'...
+Found 47 test(s).
+System check identified no issues (0 silenced).
+codigo de salida: 1
