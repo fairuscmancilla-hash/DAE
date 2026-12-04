@@ -114,3 +114,10 @@ en las tres fuentes: son la infraestructura.
 ## Convenciones del curso
 
 Nombres de código en inglés; comentarios, mensajes y entregables en español. PEP 8.
+
+## Entrega de la estudiante
+
+- `ENTREGABLE.md` y `ENTREGABLE.docx`: respuestas de los 17 pasos, clasificación de los seis fallos, las cinco preguntas por archivo, el incidente de la clave y la tabla de uso de IA.
+- `evidencias/`: salidas de pruebas, auditor y compuerta (antes y después), el ataque en vivo al precio con `curl`, la bitácora de arreglos de `shop/ai/` y el registro del agente bajo `AGENTS.md`.
+- `tools/build_docx.py`: regenera el Word desde el Markdown (requiere `python-docx`).
+- Resultado: `gate --source team` y `gate --source ai` responden ACEPTAR (código 0): 47/47 pruebas y 0 hallazgos.
