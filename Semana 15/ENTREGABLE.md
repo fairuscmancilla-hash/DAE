@@ -1,10 +1,10 @@
 ﻿# Laboratorio 15 — Seguridad en una aplicación de comercio electrónico
 
-**Estudiante:** Yajaira Mancilla  
+**Estudiante:** Yajaira Cerrón Mancilla  
 **Modalidad:** trabajo individual  
 **Curso:** Desarrollo de Aplicaciones Empresariales  
 **Docente:** Michael Montgomery Rosell  
-**Sección:** 4-C24-A  
+**Sección:** 4-C24-B  
 **Repositorio:** `https://github.com/fairuscmancilla-hash/DAE.git`  
 **Carpeta del laboratorio:** `Semana 15/`
 
@@ -33,11 +33,11 @@ El laboratorio parte de la tienda de la Semana 14 y la asegura:
 
 | Parte | Pasos | Responsable |
 |-------|-------|-------------|
-| JWT en el servidor, rutas y prueba con cliente REST | 1–4 | Yajaira Mancilla |
-| Permisos por recurso y su comprobación desde fuera | 5 | Yajaira Mancilla |
-| Cliente React: token en un solo lugar, interceptor y caducidad | 6–7 | Yajaira Mancilla |
-| Total del servidor, acceso indebido y variables de entorno | 8–10 | Yajaira Mancilla |
-| Auditoría, entregable y repositorio | 11–12 | Yajaira Mancilla |
+| JWT en el servidor, rutas y prueba con cliente REST | 1–4 | Yajaira Cerrón Mancilla |
+| Permisos por recurso y su comprobación desde fuera | 5 | Yajaira Cerrón Mancilla |
+| Cliente React: token en un solo lugar, interceptor y caducidad | 6–7 | Yajaira Cerrón Mancilla |
+| Total del servidor, acceso indebido y variables de entorno | 8–10 | Yajaira Cerrón Mancilla |
+| Auditoría, entregable y repositorio | 11–12 | Yajaira Cerrón Mancilla |
 
 ### Relación con la rúbrica
 
