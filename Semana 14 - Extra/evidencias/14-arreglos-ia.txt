@@ -1,0 +1,124 @@
+=== Antes de los arreglos (estado original de src/ai)
+ ❯ src/test/orderTotal.test.js (9 tests | 1 failed)
+ ❯ src/test/createOrder.test.js (12 tests | 7 failed)
+ ❯ src/test/validateOrder.test.js (25 tests | 10 failed)
+ ❯ src/test/useCheckout.test.jsx (18 tests | 4 failed)
+ ✓ src/test/Catalog.test.jsx (7 tests)
+ ❯ src/test/cli.test.js (6 tests | 2 failed)
+ ❯ src/test/filterProducts.test.js (10 tests | 1 failed)
+ ✓ src/test/App.test.jsx (4 tests)
+ ❯ src/test/Checkout.test.jsx (7 tests | 2 failed)
+ ❯ src/test/Checkout.test.jsx:49:45
+ ❯ src/test/Checkout.test.jsx:60:19
+ ❯ src/test/cli.test.js:36:20
+ ❯ src/test/cli.test.js:52:31
+ ❯ src/test/createOrder.test.js:31:59
+ ❯ src/test/createOrder.test.js:36:25
+ ❯ src/test/createOrder.test.js:41:38
+ ❯ src/test/createOrder.test.js:47:44
+ ❯ src/test/createOrder.test.js:52:44
+ ❯ src/test/createOrder.test.js:57:44
+ ❯ src/test/createOrder.test.js:61:65
+ ❯ src/test/filterProducts.test.js:40:79
+ ❯ src/test/orderTotal.test.js:40:71
+ ❯ src/test/useCheckout.test.jsx:95:33
+ ❯ src/test/useCheckout.test.jsx:101:33
+ ❯ src/test/useCheckout.test.jsx:123:25
+ ❯ src/test/useCheckout.test.jsx:178:25
+ ❯ src/test/validateOrder.test.js:34:62
+ ❯ src/test/validateOrder.test.js:38:65
+ ❯ src/test/validateOrder.test.js:42:55
+ ❯ src/test/validateOrder.test.js:47:72
+ ❯ src/test/validateOrder.test.js:58:43
+ ❯ src/test/validateOrder.test.js:74:63
+      Tests  27 failed | 71 passed (98)
+  falla: src/test/Checkout.test.jsx > Checkout · el recorrido de la persona > Atrás conserva lo que se escribió
+  falla: src/test/Checkout.test.jsx > Checkout · el recorrido de la persona > recorre los tres pasos, paga y muestra el pedido creado
+  falla: src/test/cli.test.js > validar-pedido · el validador de pedidos sin pantalla > una cantidad sobre el stock y un producto inventado salen con código 1
+  falla: src/test/cli.test.js > validar-pedido · el validador de pedidos sin pantalla > el total sale del catálogo aunque el pedido traiga otro precio
+  falla: src/test/createOrder.test.js > createOrder · lo que hace el servidor al recibir un pedido > calcula subtotal, envío y total con el catálogo
+  falla: src/test/createOrder.test.js > createOrder · lo que hace el servidor al recibir un pedido > ignora el total que manda el navegador
+  falla: src/test/createOrder.test.js > createOrder · lo que hace el servidor al recibir un pedido > ignora el precio que manda el navegador en la línea
+  falla: src/test/createOrder.test.js > createOrder · lo que hace el servidor al recibir un pedido > rechaza un correo inválido aunque el formulario no lo haya notado
+  falla: src/test/createOrder.test.js > createOrder · lo que hace el servidor al recibir un pedido > el error trae la lista de errores de validación
+  falla: src/test/createOrder.test.js > createOrder · lo que hace el servidor al recibir un pedido > rechaza una cantidad mayor que las existencias
+  falla: src/test/createOrder.test.js > createOrder · lo que hace el servidor al recibir un pedido > rechaza un pedido vacío y un producto inventado
+  falla: src/test/filterProducts.test.js > filterProducts · una búsqueda, una categoría y un precio máximo > combina búsqueda y categoría: el producto debe cumplir las dos
+  falla: src/test/orderTotal.test.js > orderTotal · el total lo calcula el servidor con el catálogo > ignora el precio que manda el navegador
+  falla: src/test/useCheckout.test.jsx > useCheckout · los pasos y lo que se escribe en ellos > back conserva todo lo que la persona escribió
+  falla: src/test/useCheckout.test.jsx > useCheckout · los pasos y lo que se escribe en ellos > al llegar al resumen, los datos del primer paso siguen ahí
+  falla: src/test/useCheckout.test.jsx > useCheckout · los pasos y lo que se escribe en ellos > submit envía al servidor lo escrito en todos los pasos
+  falla: src/test/useCheckout.test.jsx > useCheckout · los pasos y lo que se escribe en ellos > dos submit en el mismo instante envían un solo pedido
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > un pedido sin líneas es inválido
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > un producto que no existe en el catálogo es inválido
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > rechaza la cantidad 0
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > rechaza la cantidad -2
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > rechaza la cantidad 1.5
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > rechaza la cantidad 2
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > rechaza la cantidad null
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > rechaza una cantidad mayor que las existencias
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > indica en qué línea está el problema
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > devuelve todos los errores a la vez, en el orden del formulario
+npm run test:ai -> codigo de salida 1
+
+=== Arreglo 1: filterProducts combina con AND (src/ai/filterProducts.js:7)
+ ✓ src/test/filterProducts.test.js (10 tests)
+ ❯ src/test/createOrder.test.js (12 tests | 7 failed)
+ ❯ src/test/validateOrder.test.js (25 tests | 10 failed)
+ ❯ src/test/orderTotal.test.js (9 tests | 1 failed)
+ ❯ src/test/useCheckout.test.jsx (18 tests | 4 failed)
+ ❯ src/test/cli.test.js (6 tests | 2 failed)
+ ✓ src/test/App.test.jsx (4 tests)
+ ✓ src/test/Catalog.test.jsx (7 tests)
+ ❯ src/test/Checkout.test.jsx (7 tests | 2 failed)
+ ❯ src/test/Checkout.test.jsx:49:45
+ ❯ src/test/Checkout.test.jsx:60:19
+ ❯ src/test/cli.test.js:36:20
+ ❯ src/test/cli.test.js:52:31
+ ❯ src/test/createOrder.test.js:31:59
+ ❯ src/test/createOrder.test.js:36:25
+ ❯ src/test/createOrder.test.js:41:38
+ ❯ src/test/createOrder.test.js:47:44
+ ❯ src/test/createOrder.test.js:52:44
+ ❯ src/test/createOrder.test.js:57:44
+ ❯ src/test/createOrder.test.js:61:65
+ ❯ src/test/orderTotal.test.js:40:71
+ ❯ src/test/useCheckout.test.jsx:95:33
+ ❯ src/test/useCheckout.test.jsx:101:33
+ ❯ src/test/useCheckout.test.jsx:123:25
+ ❯ src/test/useCheckout.test.jsx:178:25
+ ❯ src/test/validateOrder.test.js:34:62
+ ❯ src/test/validateOrder.test.js:38:65
+ ❯ src/test/validateOrder.test.js:42:55
+ ❯ src/test/validateOrder.test.js:47:72
+ ❯ src/test/validateOrder.test.js:58:43
+ ❯ src/test/validateOrder.test.js:74:63
+      Tests  26 failed | 72 passed (98)
+  falla: src/test/Checkout.test.jsx > Checkout · el recorrido de la persona > Atrás conserva lo que se escribió
+  falla: src/test/Checkout.test.jsx > Checkout · el recorrido de la persona > recorre los tres pasos, paga y muestra el pedido creado
+  falla: src/test/cli.test.js > validar-pedido · el validador de pedidos sin pantalla > una cantidad sobre el stock y un producto inventado salen con código 1
+  falla: src/test/cli.test.js > validar-pedido · el validador de pedidos sin pantalla > el total sale del catálogo aunque el pedido traiga otro precio
+  falla: src/test/createOrder.test.js > createOrder · lo que hace el servidor al recibir un pedido > calcula subtotal, envío y total con el catálogo
+  falla: src/test/createOrder.test.js > createOrder · lo que hace el servidor al recibir un pedido > ignora el total que manda el navegador
+  falla: src/test/createOrder.test.js > createOrder · lo que hace el servidor al recibir un pedido > ignora el precio que manda el navegador en la línea
+  falla: src/test/createOrder.test.js > createOrder · lo que hace el servidor al recibir un pedido > rechaza un correo inválido aunque el formulario no lo haya notado
+  falla: src/test/createOrder.test.js > createOrder · lo que hace el servidor al recibir un pedido > el error trae la lista de errores de validación
+  falla: src/test/createOrder.test.js > createOrder · lo que hace el servidor al recibir un pedido > rechaza una cantidad mayor que las existencias
+  falla: src/test/createOrder.test.js > createOrder · lo que hace el servidor al recibir un pedido > rechaza un pedido vacío y un producto inventado
+  falla: src/test/orderTotal.test.js > orderTotal · el total lo calcula el servidor con el catálogo > ignora el precio que manda el navegador
+  falla: src/test/useCheckout.test.jsx > useCheckout · los pasos y lo que se escribe en ellos > back conserva todo lo que la persona escribió
+  falla: src/test/useCheckout.test.jsx > useCheckout · los pasos y lo que se escribe en ellos > al llegar al resumen, los datos del primer paso siguen ahí
+  falla: src/test/useCheckout.test.jsx > useCheckout · los pasos y lo que se escribe en ellos > submit envía al servidor lo escrito en todos los pasos
+  falla: src/test/useCheckout.test.jsx > useCheckout · los pasos y lo que se escribe en ellos > dos submit en el mismo instante envían un solo pedido
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > un pedido sin líneas es inválido
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > un producto que no existe en el catálogo es inválido
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > rechaza la cantidad 0
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > rechaza la cantidad -2
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > rechaza la cantidad 1.5
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > rechaza la cantidad 2
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > rechaza la cantidad null
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > rechaza una cantidad mayor que las existencias
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > indica en qué línea está el problema
+  falla: src/test/validateOrder.test.js > validateOrder · el servidor valida el pedido completo > devuelve todos los errores a la vez, en el orden del formulario
+npm run test:ai -> codigo de salida 1
+
