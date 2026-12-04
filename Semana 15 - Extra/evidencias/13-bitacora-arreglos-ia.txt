@@ -29,3 +29,10 @@ pruebas que fallan: 11 de 47 | hallazgos: 5 | veredicto: rechazar (codigo 1)
    [ALTO] IDOR GET /api/orders/<id>/
    [ALTO] XSS GET /api/products/<id>/reviews/
 
+=== Arreglo 3: precio y total del servidor (shop/ai/orders.py:36 y :41)
+pruebas que fallan: 9 de 47 | hallazgos: 4 | veredicto: rechazar (codigo 1)
+   [ALTO] SECRETO shop/ai/keys.py:6
+   [ALTO] XSS shop/ai/reviews.py:5
+   [ALTO] IDOR GET /api/orders/<id>/
+   [ALTO] XSS GET /api/products/<id>/reviews/
+
