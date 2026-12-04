@@ -47,3 +47,7 @@ pruebas que fallan: 4 de 47 | hallazgos: 2 | veredicto: rechazar (codigo 1)
    [ALTO] SECRETO shop/ai/keys.py:6
    [ALTO] XSS shop/ai/reviews.py:4
 
+=== Arreglo 5b: el comentario del codigo citaba el filtro y el auditor lo marco (falso positivo propio); se reescribe sin excluir nada del auditor
+pruebas que fallan: 4 de 47 | hallazgos: 1 | veredicto: rechazar (codigo 1)
+   [ALTO] SECRETO shop/ai/keys.py:6
+
