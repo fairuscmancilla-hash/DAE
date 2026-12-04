@@ -12,7 +12,7 @@
 
 ## Resumen
 
-Se partió del repositorio oficial del docente, guardado sin cambios en el commit `108201f`. Una versión anterior de esta carpeta se había reconstruido desde cero; se retiró en el commit `a672d9a` porque no usaba las pruebas, el auditor ni la compuerta del docente.
+Se partió del repositorio oficial del docente, guardado sin cambios en el commit `a6ee6cd`.
 
 | Medición | Antes | Después |
 |----------|-------|---------|
@@ -334,17 +334,17 @@ Preguntas de `AGENTS.md`: **P1** ¿quién puede usar cada vista? **P2** ¿algún
 
 ## 6. Arreglo de la versión de la IA, uno por uno (paso 13)
 
-El estado original quedó guardado en el commit `108201f`. Se hizo un commit por arreglo y, después de cada uno, se corrió `gate --source ai` (`evidencias/13-bitacora-arreglos-ia.txt`):
+El estado original quedó guardado en el commit `a6ee6cd`. Se hizo un commit por arreglo y, después de cada uno, se corrió `gate --source ai` (`evidencias/13-bitacora-arreglos-ia.txt`):
 
 | Arreglo | Commit | Pruebas que fallan (antes → después) | Hallazgos (antes → después) |
 |---------|--------|--------------------------------------|-----------------------------|
-| 1. Permiso `IsStaffOrReadOnly` en lugar de `AllowAny` | `caecfee` | 15 → 13 | 10 → 7 |
-| 2. Búsqueda con el ORM (`Q(...)`) en lugar de f-string | `6965fe0` | 13 → 11 | 7 → 5 |
-| 3. `unit_price = product.price` y total calculado en el servidor | `85e70d7` | 11 → 9 | 5 → 4 |
-| 4. `get_object_or_404(..., pk=pk, owner=request.user)` | `500479a` | 9 → 8 | 4 → 3 |
-| 5. Comentario sin el filtro `safe` (escapado automático) | `9103f75` | 8 → 4 | 3 → 2 |
-| 5b. Reescritura del comentario del propio arreglo | `8c998f9` | 4 → 4 | 2 → 1 |
-| 6. `payment_key()` lee `PAYMENT_API_KEY` del entorno | `ff93260` | 4 → **0** | 1 → **0** |
+| 1. Permiso `IsStaffOrReadOnly` en lugar de `AllowAny` | `0ec8365` | 15 → 13 | 10 → 7 |
+| 2. Búsqueda con el ORM (`Q(...)`) en lugar de f-string | `192214a` | 13 → 11 | 7 → 5 |
+| 3. `unit_price = product.price` y total calculado en el servidor | `dc0ba7e` | 11 → 9 | 5 → 4 |
+| 4. `get_object_or_404(..., pk=pk, owner=request.user)` | `55d58f0` | 9 → 8 | 4 → 3 |
+| 5. Comentario sin el filtro `safe` (escapado automático) | `efce389` | 8 → 4 | 3 → 2 |
+| 5b. Reescritura del comentario del propio arreglo | `0f28d42` | 4 → 4 | 2 → 1 |
+| 6. `payment_key()` lee `PAYMENT_API_KEY` del entorno | `164af0b` | 4 → **0** | 1 → **0** |
 
 ```text
 > python manage.py gate --source ai
@@ -359,7 +359,7 @@ El estado original quedó guardado en el commit `108201f`. Se hizo un commit por
 
 ## 7. La clave como incidente (paso 14)
 
-**Por qué sacarla del archivo no basta.** La clave quedó en el historial de git: en el commit base `108201f`, y en el commit `ff93260` como línea borrada. También está en cualquier clon, *fork*, copia de seguridad o registro de CI que la haya visto. Borrarla del archivo no la borra de ningún sitio donde ya estuvo, así que **se considera filtrada**. Reescribir el historial no sirve como solución: no alcanza las copias que ya existen.
+**Por qué sacarla del archivo no basta.** La clave quedó en el historial de git: en el commit base `a6ee6cd`, y en el commit `164af0b` como línea borrada. También está en cualquier clon, *fork*, copia de seguridad o registro de CI que la haya visto. Borrarla del archivo no la borra de ningún sitio donde ya estuvo, así que **se considera filtrada**. Reescribir el historial no sirve como solución: no alcanza las copias que ya existen.
 
 **Qué pedir al proveedor y en qué orden:**
 

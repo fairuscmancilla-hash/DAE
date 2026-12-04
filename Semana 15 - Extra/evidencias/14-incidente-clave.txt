@@ -17,5 +17,5 @@ Auditoría de la tienda — código de: team
 > busqueda de patrones de clave (sk_live/sk_test/sk_demo) en los archivos actuales de la carpeta:
    archivos con una clave: 1 -> shop/tests/test_audit.py:21, cadena de ejemplo con la que la prueba del docente comprueba que el auditor detecta claves (no es una clave de la tienda; las pruebas no se tocan)
 > ¿sigue en el historial de git? (commits que la contienen; no se imprime el valor):
-ff93260 S15 Extra IA arreglo 6: la clave de pagos se lee del entorno (la del codigo se considera filtrada y se rota)
-108201f S15 Extra: repositorio base del docente (estado original, sin cambios)
+164af0b S15 Extra IA arreglo 6: la clave de pagos se lee del entorno (la del codigo se considera filtrada y se rota)
+a6ee6cd S15 Extra: repositorio base del docente (estado original, sin cambios)

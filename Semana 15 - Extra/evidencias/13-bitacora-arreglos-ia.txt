@@ -1,4 +1,4 @@
-=== Antes de los arreglos (shop/ai original, commit 108201f)
+=== Antes de los arreglos (shop/ai original, commit a6ee6cd)
 pruebas que fallan: 15 de 47 | hallazgos: 10 | veredicto: rechazar (codigo 1)
    [ALTO] SECRETO shop/ai/keys.py:6
    [ALTO] XSS shop/ai/reviews.py:5
