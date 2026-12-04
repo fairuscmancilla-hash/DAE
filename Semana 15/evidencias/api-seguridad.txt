@@ -1,0 +1,46 @@
+== Paso 3: obtención y refresco del token (POST /api/auth/token/ y /refresh/)
+token con credenciales válidas -> HTTP 200
+   {"refresh": "<jwt 232 caracteres>", "access": "<jwt 231 caracteres>"}
+token con contraseña incorrecta -> HTTP 401
+   {"detail": "No active account found with the given credentials"}
+refresh con refresh válido -> HTTP 200
+   {"access": "<jwt 231 caracteres>"}
+refresh con refresh inventado -> HTTP 401
+   {"detail": "Token is invalid", "code": "token_not_valid"}
+   cabecera del JWT de acceso: eyJhbGciOiJIUzI1NiIs... (tipo Bearer, vida 15 minutos)
+
+== Paso 4: listado de pedidos sin token y con token
+GET /api/orders/ sin Authorization -> HTTP 401
+   {"detail": "Las credenciales de autenticación no se proveyeron."}
+GET /api/orders/ con Authorization: Bearer <access> -> HTTP 200
+   {"count": 0, "next": null, "previous": null, "results": []}
+GET /api/orders/ con el esquema viejo 'Token <...>' -> HTTP 401
+   {"detail": "Las credenciales de autenticación no se proveyeron."}
+
+== Paso 5: permisos por recurso (catálogo)
+-- sin token
+   GET    /api/catalog/products/ -> HTTP 200
+   PATCH  /api/catalog/products/{id}/ (stock) -> HTTP 401
+   POST   /api/catalog/products/ -> HTTP 401
+   DELETE /api/catalog/products/{id}/ -> HTTP 401
+-- token de cliente
+   GET    /api/catalog/products/ -> HTTP 200
+   PATCH  /api/catalog/products/{id}/ (stock) -> HTTP 403
+   POST   /api/catalog/products/ -> HTTP 403
+   DELETE /api/catalog/products/{id}/ -> HTTP 403
+-- token de staff
+   GET    /api/catalog/products/ -> HTTP 200
+   PATCH  /api/catalog/products/{id}/ (stock) -> HTTP 200
+   POST   /api/catalog/products/ -> HTTP 201
+   DELETE /api/catalog/products/{nuevo}/ -> HTTP 204
+
+== Paso 8: total manipulado enviado desde el cliente
+   cuerpo enviado: {"total": "0.01", "lines": [{"product_id": 9, "quantity": 2, "price": "0.01"}]}  (precio real en BD: 89.90)
+POST /api/orders/ con total y precio manipulados -> HTTP 201
+   {"id": 1, "created_at": "2026-12-03T23:51:37.255616-05:00", "status": "pending", "status_label": "Pendiente", "total": "179.80", "item_count": 2, "items": [{"id": 1, "product": 9, "product_name": "Bluetooth headphones", "product_image_url": "http://127.0.0.1:8013/media/products/bluetooth-headphones_
+   la API guardó: total=179.80, unit_price=89.90
+
+== Paso 9: acceso indebido al pedido de otro usuario
+GET /api/orders/1/ con el token de su dueño (cliente1) -> HTTP 200
+GET /api/orders/1/ con el token de cliente2 -> HTTP 404
+   {"detail": "No Order matches the given query."}

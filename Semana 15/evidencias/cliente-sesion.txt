@@ -1,0 +1,18 @@
+Recorrido del cliente React (Chromium + Playwright; cliente en http://127.0.0.1:5185, API en http://127.0.0.1:8013)
+Peticiones observadas en la red del navegador. Los dos GET seguidos son el doble montaje de React en modo desarrollo.
+
+login fallido: "La API rechazó los datos. detail: Usuario o contraseña incorrectos."
+login correcto: POST /api/auth/login/ -> 200
+localStorage dae15.auth: {"claves":["access","refresh","user"],"usuario":"cliente1","partes_del_jwt":3}
+mis pedidos con token: GET /api/orders/ -> 200
+
+access caducado (paso 7):
+  GET /api/orders/ -> 401 | GET /api/orders/ -> 401 | POST /api/auth/token/refresh/ -> 200 | GET /api/orders/ -> 200 | GET /api/orders/ -> 200
+  access renovado en localStorage: true | la persona sigue en /orders
+  (los dos 401 simultaneos comparten UN solo refresco: refreshPromise)
+
+refresh tampoco valido (paso 7):
+  GET /api/orders/ -> 401 | GET /api/orders/ -> 401 | POST /api/auth/token/refresh/ -> 401
+  ruta final: /login | sesion guardada: null (clearAuth + evento dae15:unauthorized)
+
+catalogo sin sesion: GET /api/catalog/products/ -> 200 (recurso publico)

@@ -25,6 +25,7 @@ Aquí se guardan los trabajos, ejercicios y proyectos desarrollados por semana.
 | Semana 13 - Extra | Carrito revisado por pruebas: dinero exacto, existencias, cupones y auditoría de IA | Django + pruebas + compuerta sin pantalla | Completada |
 | Semana 14 | Tienda con ingreso por token, carrito compartido y pedidos con control de stock | Django REST Framework + React + Axios | Completada |
 | Semana 14 - Extra | Checkout de la tienda revisado por pruebas: filtros, validación, total, pasos y seis fallos de una IA | React + Vite + Vitest + compuerta sin pantalla | Completada |
+| Semana 15 | Seguridad de la tienda: JWT con refresco, permisos por recurso, variables de entorno y auditoría | Django REST Framework + SimpleJWT + React + Axios | Completada |
 
 > El laboratorio extra opcional de la Semana 09 está en `Semana 09 - Extra/`.
 > El laboratorio extra de la Semana 10 (bandeja de aprobaciones) está en `Semana 10 - Extra/`.
@@ -34,3 +35,4 @@ Aquí se guardan los trabajos, ejercicios y proyectos desarrollados por semana.
 > El laboratorio extra de la Semana 13 está en `Semana 13 - Extra/`: carrito con `Decimal`, existencias y un solo cupón, cinco fallos de la IA corregidos método por método, auditoría `audit_cart`, duelo `duelo` y compuerta `gate`. Incluye `AGENTS.md`, `AI_USAGE.md`, `ENTREGABLE.md`, `ENTREGABLE.docx`, seis carritos en `carts/` y evidencias de las compuertas.
 > El laboratorio de la Semana 14 está en `Semana 14/`: proyecto acumulado con ingreso por token, identidad persistente en el cliente, carrito compartido en `localStorage` y pedidos creados en el servidor con validación de stock y respuesta `409` para la última unidad. Incluye `ENTREGABLE.md`, `ENTREGABLE.docx`, README de servidor/cliente y `evidencias/` con capturas, respuestas REST y pruebas.
 > El laboratorio extra de la Semana 14 está en `Semana 14 - Extra/`: cinco módulos de `src/shop/` escritos contra 98 pruebas, revisión y arreglo uno por uno de los seis fallos de `src/ai/`, validador de pedidos y compuerta en código 0. Incluye `ENTREGABLE.md`, `ENTREGABLE.docx` y `evidencias/` con salidas y capturas.
+> El laboratorio de la Semana 15 está en `Semana 15/`: JWT (acceso de 15 minutos y refresco), catálogo público y escritura solo para staff, pedidos por dueño, `.env` cargado por `settings.py`, refresco automático en el interceptor de Axios y auditoría de 16 comprobaciones. Incluye `ENTREGABLE.md`, `ENTREGABLE.docx` y `evidencias/` con salidas reales y capturas.

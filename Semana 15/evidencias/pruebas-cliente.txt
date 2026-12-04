@@ -1,0 +1,14 @@
+
+ RUN  v5.1.1 C:/Users/Yajaira/Desktop/TECSUP/4 CICLO/DAE/DAE/Semana 15/client
+
+
+ Test Files  13 passed (13)
+      Tests  46 passed (46)
+   Start at  23:48:41
+   Duration  9.80s (environment 70%, setup 13%, import 8%, tests 6%, transform 2%, worker 1%)
+
+Environment  jsdom was created 13 times · 38.23s total, 70% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+
+codigo de salida: 0

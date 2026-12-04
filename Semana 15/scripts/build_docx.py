@@ -99,7 +99,7 @@ def add_image(document, caption, relative_path):
 def add_page_footer(section):
     paragraph = section.footer.paragraphs[0]
     paragraph.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    paragraph.add_run("Laboratorio 14 - DAE    |    Página ")
+    paragraph.add_run("Laboratorio 15 - DAE    |    Página ")
     run = paragraph.add_run()
     for kind, text in (("begin", None), (None, "PAGE"), ("end", None)):
         if kind:
