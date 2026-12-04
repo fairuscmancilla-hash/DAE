@@ -1,7 +1,7 @@
 from decimal import Decimal
 
 from django.contrib.auth.models import User
-from rest_framework.authtoken.models import Token
+from rest_framework_simplejwt.tokens import RefreshToken
 from rest_framework.test import APITestCase
 
 from catalog.models import Category, Product
@@ -17,7 +17,6 @@ class OrderApiTests(APITestCase):
         self.other = User.objects.create_user(
             username="cliente2", password="Clave-de-prueba-14"
         )
-        self.token = Token.objects.create(user=self.user)
         self.category = Category.objects.create(name="Drinks")
         self.coffee = Product.objects.create(
             category=self.category,
@@ -34,10 +33,9 @@ class OrderApiTests(APITestCase):
             stock=1,
         )
 
-    def authenticate(self, token=None):
-        self.client.credentials(
-            HTTP_AUTHORIZATION=f"Token {(token or self.token).key}"
-        )
+    def authenticate(self, user=None):
+        access = RefreshToken.for_user(user or self.user).access_token
+        self.client.credentials(HTTP_AUTHORIZATION=f"Bearer {access}")
 
     def test_orders_require_a_token(self):
         response = self.client.get("/api/orders/")
@@ -92,6 +90,31 @@ class OrderApiTests(APITestCase):
         self.assertEqual(response.status_code, 200)
         self.assertEqual(response.data["count"], 1)
         self.assertEqual(response.data["results"][0]["id"], mine.id)
+
+    def test_the_server_ignores_a_manipulated_total_and_price(self):
+        self.authenticate()
+
+        response = self.client.post(
+            "/api/orders/",
+            {
+                "total": "0.01",
+                "lines": [{"product_id": self.coffee.id, "quantity": 2, "price": "0.01", "unit_price": "0.01"}],
+            },
+            format="json",
+        )
+
+        self.assertEqual(response.status_code, 201)
+        order = Order.objects.get(pk=response.data["id"])
+        self.assertEqual(order.total, Decimal("25.00"))
+        self.assertEqual(order.items.get().unit_price, Decimal("12.50"))
+
+    def test_the_owner_reads_their_order_and_the_other_user_gets_404(self):
+        mine = Order.objects.create(user=self.user, total=Decimal("12.50"))
+        self.authenticate()
+        self.assertEqual(self.client.get(f"/api/orders/{mine.id}/").status_code, 200)
+
+        self.authenticate(self.other)
+        self.assertEqual(self.client.get(f"/api/orders/{mine.id}/").status_code, 404)
 
     def test_detail_cannot_read_another_users_order(self):
         foreign = Order.objects.create(user=self.other, total=Decimal("4.25"))

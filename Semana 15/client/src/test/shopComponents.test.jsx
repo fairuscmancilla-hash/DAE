@@ -58,7 +58,8 @@ describe("store header", () => {
     window.localStorage.setItem(
       AUTH_STORAGE_KEY,
       JSON.stringify({
-        token: "abc",
+        access: "access-abc",
+        refresh: "refresh-abc",
         user: { id: 1, username: "cliente1", full_name: "Cliente Uno" },
       }),
     );

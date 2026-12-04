@@ -5,10 +5,32 @@ from pathlib import Path
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-# No credentials in code: the key comes from the environment. The fallback is a
-# throwaway value that only makes sense on a classroom machine.
-SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "dev-only-not-a-secret")
-DEBUG = True
+
+def load_env_file(path):
+    """Load KEY=VALUE lines from server/.env into os.environ (real environment variables win)."""
+    if not path.exists():
+        return
+    for raw in path.read_text(encoding="utf-8-sig").splitlines():
+        line = raw.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, value = line.split("=", 1)
+        os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
+
+
+load_env_file(BASE_DIR / ".env")
+
+DEBUG = os.environ.get("DJANGO_DEBUG", "1") == "1"
+
+# No credentials in code: the key comes from the environment (.env or the shell). Without it,
+# only a development run may use a throwaway key; any other run refuses to start.
+SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "")
+if not SECRET_KEY:
+    if not DEBUG:
+        from django.core.exceptions import ImproperlyConfigured
+
+        raise ImproperlyConfigured("DJANGO_SECRET_KEY is required when DJANGO_DEBUG=0.")
+    SECRET_KEY = "dev-only-throwaway-key-not-for-production-use"
 ALLOWED_HOSTS = ["localhost", "127.0.0.1", "testserver"]
 
 INSTALLED_APPS = [

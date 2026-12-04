@@ -1,12 +1,27 @@
 from django.db.models import Count
 from drf_spectacular.utils import OpenApiParameter, extend_schema, extend_schema_view
 from rest_framework import filters, viewsets
+from rest_framework.authentication import TokenAuthentication
+from rest_framework.permissions import IsAuthenticated
+from rest_framework_simplejwt.authentication import JWTAuthentication
 
 from .models import Exam, Question
+from .permissions import AgentPermission
 from .serializers import ExamSerializer, QuestionSerializer
 
 
-class ExamViewSet(viewsets.ModelViewSet):
+class QuizAccessMixin:
+    """The quiz keeps its role rule (person / agent / reader) on top of identity.
+
+    People in the browser send a JWT. The headless agent from week 8 (quizctl and the gateway)
+    keeps its own per-account DRF token, issued from the admin and revocable there.
+    """
+
+    authentication_classes = [JWTAuthentication, TokenAuthentication]
+    permission_classes = [IsAuthenticated, AgentPermission]
+
+
+class ExamViewSet(QuizAccessMixin, viewsets.ModelViewSet):
     serializer_class = ExamSerializer
     queryset = Exam.objects.annotate(question_count=Count("questions")).order_by("id")
 
@@ -18,7 +33,7 @@ class ExamViewSet(viewsets.ModelViewSet):
         ]
     )
 )
-class QuestionViewSet(viewsets.ModelViewSet):
+class QuestionViewSet(QuizAccessMixin, viewsets.ModelViewSet):
     serializer_class = QuestionSerializer
     filter_backends = [filters.SearchFilter]
     search_fields = ["text"]

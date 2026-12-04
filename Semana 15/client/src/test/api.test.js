@@ -4,9 +4,20 @@ import { api, createQuestion, deleteQuestion, describeApiError, fetchQuestions }
 afterEach(() => vi.restoreAllMocks());
 
 describe("API client", () => {
-  it("keeps a single base address with the token header", () => {
+  it("keeps a single base address and no token baked into the bundle", () => {
     expect(api.defaults.baseURL).toMatch(/\/api\/$/);
-    expect(api.defaults.headers.Authorization).toMatch(/^Token /);
+    expect(api.defaults.headers.Authorization).toBeUndefined();
+    expect(api.defaults.headers.common?.Authorization).toBeUndefined();
+  });
+
+  it("adds the logged-in person's JWT as Bearer on each request", async () => {
+    window.localStorage.setItem(
+      "dae15.auth",
+      JSON.stringify({ access: "acc-1", refresh: "ref-1", user: { username: "ana" } }),
+    );
+    const config = await api.interceptors.request.handlers[0].fulfilled({ headers: {} });
+    expect(config.headers.Authorization).toBe("Bearer acc-1");
+    window.localStorage.clear();
   });
 
   it("lists questions and keeps count", async () => {

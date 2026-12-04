@@ -1,16 +1,9 @@
-import axios from "axios";
+import { apiClient } from "../services/apiClient.js";
 
-// Single place for the API address. No component writes a URL by hand.
-const baseURL = import.meta.env.VITE_API_BASE_URL || "http://127.0.0.1:8001";
-const token = import.meta.env.VITE_QUIZ_TOKEN || "";
-
-export const api = axios.create({
-  baseURL: `${baseURL}/api/`,
-  headers: {
-    Authorization: `Token ${token}`,
-    "Content-Type": "application/json",
-  },
-});
+// The quiz screens (labs 11-13) share the store's API client: one base address, and the JWT of the
+// person who logged in, added by the interceptor. No token is read from a VITE_ variable: those are
+// bundled into the JavaScript that every browser downloads.
+export const api = apiClient;
 
 function flatMessages(value) {
   if (Array.isArray(value)) return value.map(flatMessages).join(" ");

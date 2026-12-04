@@ -16,11 +16,12 @@ beforeEach(() => vi.clearAllMocks());
 describe("store services", () => {
   it("logs in through the auth endpoint", async () => {
     apiClient.post.mockResolvedValue({
-      data: { token: "abc", user: { id: 1, username: "cliente1" } },
+      data: { access: "acc", refresh: "ref", user: { id: 1, username: "cliente1" } },
     });
 
     await expect(authService.login("cliente1", "clave")).resolves.toEqual({
-      token: "abc",
+      access: "acc",
+      refresh: "ref",
       user: { id: 1, username: "cliente1" },
     });
     expect(apiClient.post).toHaveBeenCalledWith("auth/login/", {
