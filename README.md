@@ -23,6 +23,7 @@ Aquí se guardan los trabajos, ejercicios y proyectos desarrollados por semana.
 | Semana 12 | Servicios Web: CORS en Django y cliente React con Axios (listar, crear, eliminar y tres estados) | Django REST Framework + React + Axios | Completada |
 | Semana 13 | Catálogo de comercio electrónico: modelos anidados, capa de servicios y admin | Django REST Framework + React + Axios | Completada |
 | Semana 13 - Extra | Carrito revisado por pruebas: dinero exacto, existencias, cupones y auditoría de IA | Django + pruebas + compuerta sin pantalla | Completada |
+| Semana 14 | Tienda con ingreso por token, carrito compartido y pedidos con control de stock | Django REST Framework + React + Axios | Completada |
 
 > El laboratorio extra opcional de la Semana 09 está en `Semana 09 - Extra/`.
 > El laboratorio extra de la Semana 10 (bandeja de aprobaciones) está en `Semana 10 - Extra/`.
@@ -30,3 +31,4 @@ Aquí se guardan los trabajos, ejercicios y proyectos desarrollados por semana.
 > El laboratorio de la Semana 12 está en `Semana 12/`: `server/` (API del Lab 8 con CORS) y `client/` (React del Lab 11 con Axios). Incluye `ENTREGABLE.md`, `ENTREGABLE.docx` y `evidencias/` con capturas reales de los tres estados y de los dos errores provocados.
 > El laboratorio de la Semana 13 está en `Semana 13/`: `server/` con la app `catalog` (categorías, productos, serializadores anidados y administrador) y `client/` con `src/services/` como única capa de consumo de la API. Incluye `ENTREGABLE.md`, `ENTREGABLE.docx`, `API_TABLE.md` y `evidencias/` con diagrama, capturas del CRUD, filtro, error y admin.
 > El laboratorio extra de la Semana 13 está en `Semana 13 - Extra/`: carrito con `Decimal`, existencias y un solo cupón, cinco fallos de la IA corregidos método por método, auditoría `audit_cart`, duelo `duelo` y compuerta `gate`. Incluye `AGENTS.md`, `AI_USAGE.md`, `ENTREGABLE.md`, `ENTREGABLE.docx`, seis carritos en `carts/` y evidencias de las compuertas.
+> El laboratorio de la Semana 14 está en `Semana 14/`: proyecto acumulado con ingreso por token, identidad persistente en el cliente, carrito compartido en `localStorage` y pedidos creados en el servidor con validación de stock y respuesta `409` para la última unidad. Incluye `ENTREGABLE.md`, `ENTREGABLE.docx`, README de servidor/cliente y `evidencias/` con capturas, respuestas REST y pruebas.
