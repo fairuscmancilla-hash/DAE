@@ -51,3 +51,6 @@ pruebas que fallan: 4 de 47 | hallazgos: 2 | veredicto: rechazar (codigo 1)
 pruebas que fallan: 4 de 47 | hallazgos: 1 | veredicto: rechazar (codigo 1)
    [ALTO] SECRETO shop/ai/keys.py:6
 
+=== Arreglo 6: clave de pagos desde el entorno (shop/ai/keys.py:6, clave escrita en el codigo)
+pruebas que fallan: 0 de 47 | hallazgos: 0 | veredicto: aceptar (codigo 0)
+
