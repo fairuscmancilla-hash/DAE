@@ -42,3 +42,8 @@ pruebas que fallan: 8 de 47 | hallazgos: 3 | veredicto: rechazar (codigo 1)
    [ALTO] XSS shop/ai/reviews.py:5
    [ALTO] XSS GET /api/products/<id>/reviews/
 
+=== Arreglo 5: comentario escapado (shop/ai/reviews.py:5, filtro safe)
+pruebas que fallan: 4 de 47 | hallazgos: 2 | veredicto: rechazar (codigo 1)
+   [ALTO] SECRETO shop/ai/keys.py:6
+   [ALTO] XSS shop/ai/reviews.py:4
+
