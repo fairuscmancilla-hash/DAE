@@ -1,0 +1,11 @@
+catalogo: 9 productos visibles
+persistencia: el carrito conserva 3 unidades después de recargar
+carrito: 2 líneas y total S/ 198.70
+checkout sin sesión: redirige al ingreso y conserva el carrito
+login fallido: HTTP 400 · La API rechazó los datos. detail: Usuario o contraseña incorrectos.
+login correcto: HTTP 200 con token de DRF
+sesión visible: Hola,
+Cliente Uno
+pedido: HTTP 201 · id 1 · total 198.70
+admin: 1 pedido(s) en la base de datos
+consola: 0 error(es)

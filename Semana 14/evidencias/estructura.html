@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Semana 14 · estructura del proyecto</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        font-family: "Cascadia Code", "Consolas", monospace;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        background: #0f172a;
+        color: #dbeafe;
+      }
+      .window {
+        width: 1120px;
+        margin: 40px auto;
+        border: 1px solid #334155;
+        border-radius: 14px;
+        overflow: hidden;
+        box-shadow: 0 30px 80px rgb(0 0 0 / 0.45);
+        background: #111827;
+      }
+      .titlebar {
+        display: flex;
+        align-items: center;
+        gap: 0.55rem;
+        padding: 0.8rem 1rem;
+        background: #1e293b;
+        color: #cbd5e1;
+        font-size: 0.85rem;
+      }
+      .dot { width: 12px; height: 12px; border-radius: 50%; }
+      .dot:nth-child(1) { background: #f87171; }
+      .dot:nth-child(2) { background: #fbbf24; }
+      .dot:nth-child(3) { background: #34d399; }
+      .titlebar strong { margin-left: 0.8rem; font-weight: 600; }
+      .content { display: grid; grid-template-columns: 290px 1fr; min-height: 740px; }
+      .sidebar {
+        border-right: 1px solid #1e293b;
+        background: #0b1220;
+        padding: 1rem 0.9rem;
+      }
+      .sidebar h2 {
+        margin: 0 0 0.9rem;
+        color: #93c5fd;
+        font-size: 0.72rem;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+      }
+      .tree { font-size: 0.86rem; line-height: 1.8; white-space: pre; color: #cbd5e1; }
+      .folder { color: #fde68a; }
+      .file { color: #bfdbfe; }
+      .key { color: #86efac; font-weight: 700; }
+      .editor { padding: 1.2rem 1.5rem; background: #0f172a; }
+      .editor h1 { margin: 0 0 0.3rem; color: #f8fafc; font-size: 1.15rem; }
+      .editor p { margin: 0 0 1.2rem; color: #94a3b8; font-size: 0.85rem; }
+      .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; }
+      .card {
+        border: 1px solid #1e40af;
+        border-radius: 10px;
+        background: #111c34;
+        padding: 0.9rem 1rem;
+      }
+      .card h3 { margin: 0 0 0.35rem; color: #93c5fd; font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase; }
+      .card p { margin: 0; color: #cbd5e1; font-size: 0.8rem; line-height: 1.55; }
+      .tag { color: #86efac; }
+      .footer {
+        margin-top: 1rem;
+        padding: 0.8rem 1rem;
+        border-radius: 9px;
+        background: #172554;
+        color: #bfdbfe;
+        font-size: 0.8rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="window">
+      <div class="titlebar">
+        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+        <strong>Semana 14 · estructura del proyecto</strong>
+      </div>
+      <div class="content">
+        <aside class="sidebar">
+          <h2>Explorer</h2>
+          <div class="tree"><span class="folder">Semana 14/</span>
+├── <span class="folder">server/</span>
+│   ├── <span class="folder">accounts/</span>
+│   │   ├── <span class="key">serializers.py</span>
+│   │   ├── <span class="key">views.py</span>
+│   │   └── <span class="key">urls.py</span>
+│   ├── <span class="folder">orders/</span>
+│   │   ├── <span class="key">models.py</span>
+│   │   ├── <span class="key">serializers.py</span>
+│   │   ├── <span class="key">views.py</span>
+│   │   ├── <span class="key">urls.py</span>
+│   │   ├── <span class="key">tests.py</span>
+│   │   └── <span class="folder">management/</span>
+│   ├── <span class="folder">catalog/</span>
+│   ├── <span class="folder">quiz/</span>
+│   ├── <span class="folder">config/</span>
+│   │   ├── settings.py
+│   │   └── urls.py
+│   └── requirements.txt
+├── <span class="folder">client/</span>
+│   ├── <span class="folder">src/context/</span>
+│   │   ├── <span class="key">AuthContext.jsx</span>
+│   │   └── <span class="key">CartContext.jsx</span>
+│   ├── <span class="folder">src/lib/</span>
+│   │   ├── <span class="key">cart.js</span>
+│   │   ├── <span class="key">authStorage.js</span>
+│   │   └── <span class="key">router.js</span>
+│   ├── <span class="folder">src/pages/</span>
+│   │   ├── <span class="key">CatalogPage.jsx</span>
+│   │   ├── <span class="key">ProductDetailPage.jsx</span>
+│   │   ├── <span class="key">CartPage.jsx</span>
+│   │   ├── <span class="key">LoginPage.jsx</span>
+│   │   └── <span class="key">OrdersPage.jsx</span>
+│   ├── <span class="folder">src/services/</span>
+│   │   ├── <span class="key">authService.js</span>
+│   │   ├── <span class="key">orderService.js</span>
+│   │   └── <span class="key">apiClient.js</span>
+│   ├── <span class="key">src/components/ShopHeader.jsx</span>
+│   ├── <span class="key">src/styles/shop.css</span>
+│   └── <span class="folder">src/test/</span>
+├── <span class="folder">evidencias/</span>
+├── <span class="key">ENTREGABLE.md</span>
+└── <span class="key">README.md</span></div>
+        </aside>
+        <section class="editor">
+          <h1>Componentes de la tienda</h1>
+          <p>Proyecto acumulativo de la semana 13, extendido con ingreso, carrito y pedidos.</p>
+          <div class="cards">
+            <div class="card">
+              <h3>Servidor</h3>
+              <p><span class="tag">accounts</span> emite el token; <span class="tag">orders</span> guarda el pedido, calcula el total y descuenta stock. Las vistas de pedidos exigen <strong>IsAuthenticated</strong>.</p>
+            </div>
+            <div class="card">
+              <h3>Cliente</h3>
+              <p><span class="tag">AuthContext</span> conserva identidad y token; <span class="tag">CartContext</span> comparte el carrito; <span class="tag">localStorage</span> lo mantiene tras recargar.</p>
+            </div>
+            <div class="card">
+              <h3>Rutas</h3>
+              <p>Catálogo, detalle, carrito, ingreso y mis pedidos. El router de hash conserva el destino posterior al ingreso.</p>
+            </div>
+            <div class="card">
+              <h3>Pruebas</h3>
+              <p>85 pruebas de Django, 43 pruebas de React, build de Vite y recorrido E2E con Chrome: login, carrito, pedido y caso de última unidad.</p>
+            </div>
+          </div>
+          <div class="footer">API: http://127.0.0.1:8003 · Cliente: http://127.0.0.1:5175</div>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>

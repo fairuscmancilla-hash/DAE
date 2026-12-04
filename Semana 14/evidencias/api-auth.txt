@@ -1,0 +1,10 @@
+POST /api/auth/login/ valido -> HTTP 200
+  user: {'id': 2, 'username': 'cliente1', 'email': 'cliente1@example.com', 'first_name': 'Cliente', 'last_name': 'Uno', 'full_name': 'Cliente Uno', 'is_staff': False}
+  token: ************ (recibido, longitud 40)
+POST /api/auth/login/ invalido -> HTTP 400
+  body: {"detail":["Usuario o contraseña incorrectos."]}
+GET /api/orders/ sin token -> HTTP 401
+GET /api/orders/ con token -> HTTP 200
+  pedidos del usuario: 2
+  pedido #2: estado=pending, total=9.50, lineas=1
+  pedido #1: estado=pending, total=198.70, lineas=2

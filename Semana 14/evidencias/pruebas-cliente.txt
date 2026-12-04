@@ -1,0 +1,17 @@
+
+> dae-s14-tienda-cliente@1.0.0 test
+> vitest run
+
+
+ RUN  v5.1.1 C:/Users/Yajaira/Desktop/TECSUP/4 CICLO/DAE/DAE/Semana 14/client
+
+
+ Test Files  12 passed (12)
+      Tests  43 passed (43)
+   Start at  12:33:20
+   Duration  11.63s (environment 72%, setup 11%, import 7%, tests 5%, transform 4%, worker 1%)
+
+Environment  jsdom was created 12 times · 45.17s total, 72% of tracked time
+             create it once per worker with pool: 'vmThreads' (keeps per-file isolation) or isolate: false (shares it across files)
+             learn more: https://vitest.dev/guide/improving-performance#test-environments
+

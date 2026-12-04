@@ -1,0 +1,11 @@
+stock inicial de «Green tea 100 g»: 1
+cliente1: login HTTP 200
+cliente1: primer pedido HTTP 201 · id 2 · total 9.50
+stock después del primer pedido: 0
+cliente2: login HTTP 200
+cliente2: segundo pedido HTTP 409
+API: {"detail":"Stock insuficiente para «Green tea 100 g»: quedan 0 unidad(es).","product_id":"2","available":"0"}
+interfaz: No hay stock suficiente para completar el pedido. Stock insuficiente para «Green tea 100 g»: quedan 0 unidad(es).
+stock después del segundo intento: 0
+admin: 2 pedidos en la base de datos
+admin: 3 usuarios en la base de datos
