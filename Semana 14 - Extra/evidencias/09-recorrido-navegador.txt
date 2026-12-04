@@ -1,0 +1,20 @@
+Recorrido en el navegador (Chromium + Playwright, http://127.0.0.1:5176, codigo de src/shop)
+
+Filtros
+buscar "mouse": 2 productos
+"mouse" + Teclados: 0 productos
+"mouse" + Ratones + max S/ 60: 1 producto
+
+Compra completa
+carrito (2 x Mouse M3 desde el catalogo, 1 x Audifonos desde el detalle): Subtotal S/ 193.00 | Envio S/ 10.00 | Total provisional S/ 203.00
+paso datos con correo "ana-sin-arroba": El correo no es valido. (no avanza)
+paso pago con medio "efectivo" (opcion inyectada en el select): Elige un medio de pago. (no avanza)
+Atras desde pago, datos conservados: Ana Torres | ana@example.com | 987654321 | Av. Cayma 123, Arequipa
+medio de pago al volver: yape (se conserva)
+pedido: Pedido PED-0001 creado | Total cobrado: S/ 203.00 | 2 x Mouse inalambrico M3 (S/ 59.00) | 1 x Audifonos con microfono (S/ 75.00)
+carrito despues de pagar: Carrito (0)
+
+Cantidad mayor que las existencias escrita a mano en el carrito
+carrito con 5 parlantes (stock 1): Subtotal S/ 550.00 | Envio Gratis | Total provisional S/ 550.00
+respuesta del servidor: No se pudo crear el pedido: Pedido invalido (stock)
+paso actual: 3. Resumen (no se crea el pedido; se puede volver y corregir)
