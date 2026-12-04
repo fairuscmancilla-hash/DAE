@@ -243,3 +243,18 @@ npm run test:ai -> codigo de salida 1
   falla: src/test/useCheckout.test.jsx > useCheckout · los pasos y lo que se escribe en ellos > dos submit en el mismo instante envían un solo pedido
 npm run test:ai -> codigo de salida 1
 
+=== Arreglo 5: el formulario sobrevive al cambiar de paso (src/ai/useCheckout.js:17-21)
+ ✓ src/test/orderTotal.test.js (9 tests)
+ ✓ src/test/validateOrder.test.js (25 tests)
+ ✓ src/test/createOrder.test.js (12 tests)
+ ❯ src/test/useCheckout.test.jsx (18 tests | 1 failed)
+ ✓ src/test/Catalog.test.jsx (7 tests)
+ ✓ src/test/cli.test.js (6 tests)
+ ✓ src/test/filterProducts.test.js (10 tests)
+ ✓ src/test/App.test.jsx (4 tests)
+ ✓ src/test/Checkout.test.jsx (7 tests)
+ ❯ src/test/useCheckout.test.jsx:178:25
+      Tests  1 failed | 97 passed (98)
+  falla: src/test/useCheckout.test.jsx > useCheckout · los pasos y lo que se escribe en ellos > dos submit en el mismo instante envían un solo pedido
+npm run test:ai -> codigo de salida 1
+
