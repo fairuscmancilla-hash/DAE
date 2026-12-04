@@ -1,0 +1,2 @@
+{"query":"mouse","category":"Ratones"} | IA: Mouse inalámbrico M3, Mouse gamer G502 | mío: Mouse inalámbrico M3, Mouse gamer G502
+{"query":"mouse","category":"Teclados"} | IA: Teclado mecánico K87, Teclado compacto K60, Mouse inalámbrico M3, Mouse gamer G502 | mío: (vacío)

@@ -1,0 +1,4 @@
+Estado inicial en el navegador (src/shop del repositorio base, antes de escribir los modulos)
+buscar "mouse": 8 productos (el buscador no filtra)
+carrito con 1 x Mouse M3: Subtotal S/ 0.00 | Envio Gratis | Total provisional S/ 0.00 (el total sale en cero)
+checkout: al escribir "Ana Torres" el campo Nombre queda "" y Continuar se queda en 1. Datos (el checkout no avanza)

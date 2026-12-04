@@ -1,0 +1,35 @@
+Diff candidato propuesto por el agente (Claude Code) para src/ai/orderTotal.js:
+"trabajar el subtotal en soles y redondear al final, para que se lea como en la boleta"
+
+diff --git a/Semana 14 - Extra/src/ai/orderTotal.js b/Semana 14 - Extra/src/ai/orderTotal.js
+index 64264a9..f72a2e0 100644
+--- a/Semana 14 - Extra/src/ai/orderTotal.js	
++++ b/Semana 14 - Extra/src/ai/orderTotal.js	
+@@ -2,13 +2,14 @@ export const SHIPPING_COST = 1000; // S/ 10.00
+ export const FREE_SHIPPING_FROM = 20000; // envío gratis desde S/ 200.00, inclusive
+ 
+ export function orderTotal(lines, catalog) {
+-  let subtotal = 0;
++  let subtotalSoles = 0;
+   for (const line of lines) {
+     const product = catalog.find((p) => p.id === line.productId);
+     if (!product) throw new Error(`Producto desconocido: ${line.productId}`);
+     // Fix 2: the price always comes from the catalog; line.price is what the browser sent and is ignored.
+-    subtotal += product.price * line.qty;
++    subtotalSoles += (product.price / 100) * line.qty;
+   }
++  const subtotal = Math.round(subtotalSoles * 100);
+   const shipping = subtotal === 0 || subtotal >= FREE_SHIPPING_FROM ? 0 : SHIPPING_COST;
+   return { subtotal, shipping, total: subtotal + shipping };
+ }
+
+> npm run compuerta -- --origen ai (con el diff aplicado)
+Compuerta: los módulos de la IA (origen ai)
+  pruebas     pasan  98   fallan   0
+  pedidos     4 de 4 como se esperaba
+  veredicto   ACEPTAR (código de salida 0)
+codigo de salida: 0
+
+> comprobacion manual: 3 x 0.10 soles (precio 10 centimos)
+con el diff  : {"subtotal":30,"shipping":1000,"total":1030}
+en soles sin redondear: 0.1*3 = 0.30000000000000004

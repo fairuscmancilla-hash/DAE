@@ -1,0 +1,17 @@
+> npm run validar -- pedidos/cantidad-mal.json --origen ai
+ERROR pedido inválido: 2 problema(s)
+  - lines[0]: stock
+  - lines[1]: producto
+codigo de salida: 1
+
+> npm run validar -- pedidos/precio-alterado.json --origen ai --json
+{
+  "valid": true,
+  "errors": [],
+  "totals": {
+    "subtotal": 59900,
+    "shipping": 0,
+    "total": 59900
+  }
+}
+codigo de salida: 0

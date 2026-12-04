@@ -1,0 +1,34 @@
+{
+  "origen": "ai",
+  "tests": {
+    "total": 98,
+    "passed": 98,
+    "failed": 0,
+    "failing": []
+  },
+  "pedidos": [
+    {
+      "file": "pedidos/ok.json",
+      "expected": "crear, cobra S/ 128.00",
+      "ok": true
+    },
+    {
+      "file": "pedidos/email-malo.json",
+      "expected": "rechazar: email:email",
+      "ok": true
+    },
+    {
+      "file": "pedidos/cantidad-mal.json",
+      "expected": "rechazar: lines[0]:stock, lines[1]:producto",
+      "ok": true
+    },
+    {
+      "file": "pedidos/precio-alterado.json",
+      "expected": "crear, cobra S/ 599.00",
+      "ok": true
+    }
+  ],
+  "verdict": "aceptar",
+  "exit_code": 0
+}
+codigo de salida: 0

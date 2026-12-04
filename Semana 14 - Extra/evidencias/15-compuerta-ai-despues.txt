@@ -1,0 +1,5 @@
+Compuerta: los módulos de la IA (origen ai)
+  pruebas     pasan  98   fallan   0
+  pedidos     4 de 4 como se esperaba
+  veredicto   ACEPTAR (código de salida 0)
+codigo de salida: 0
