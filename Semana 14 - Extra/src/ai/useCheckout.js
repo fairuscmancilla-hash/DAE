@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { orderTotal } from "./orderTotal.js";
 import { validateOrder } from "./validateOrder.js";
 
@@ -13,6 +13,7 @@ export function useCheckout({ lines, catalog, createOrder }) {
   const [submitting, setSubmitting] = useState(false);
   const [order, setOrder] = useState(null);
   const [error, setError] = useState(null);
+  const inFlight = useRef(false);
 
   // Fix 5: the AI cleared the form on every step change (useEffect on [step]). The form lives in one state that
   // survives Back and Continue; next() and back() clear only the errors.
@@ -46,7 +47,10 @@ export function useCheckout({ lines, catalog, createOrder }) {
   };
 
   const submit = async () => {
-    if (step !== "resumen" || submitting) return null;
+    // Fix 6: `submitting` is state, so two calls before React renders again both read false. The ref changes
+    // synchronously and blocks the second call in the same instant.
+    if (step !== "resumen" || inFlight.current) return null;
+    inFlight.current = true;
     setSubmitting(true);
     setError(null);
     try {
@@ -58,6 +62,7 @@ export function useCheckout({ lines, catalog, createOrder }) {
       setError(err);
       return null;
     } finally {
+      inFlight.current = false;
       setSubmitting(false);
     }
   };

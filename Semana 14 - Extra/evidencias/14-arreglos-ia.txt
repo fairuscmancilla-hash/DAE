@@ -258,3 +258,16 @@ npm run test:ai -> codigo de salida 1
   falla: src/test/useCheckout.test.jsx > useCheckout · los pasos y lo que se escribe en ellos > dos submit en el mismo instante envían un solo pedido
 npm run test:ai -> codigo de salida 1
 
+=== Arreglo 6: guardia contra el doble envio con useRef (src/ai/useCheckout.js:51)
+ ✓ src/test/orderTotal.test.js (9 tests)
+ ✓ src/test/validateOrder.test.js (25 tests)
+ ✓ src/test/createOrder.test.js (12 tests)
+ ✓ src/test/useCheckout.test.jsx (18 tests)
+ ✓ src/test/Catalog.test.jsx (7 tests)
+ ✓ src/test/cli.test.js (6 tests)
+ ✓ src/test/filterProducts.test.js (10 tests)
+ ✓ src/test/App.test.jsx (4 tests)
+ ✓ src/test/Checkout.test.jsx (7 tests)
+      Tests  98 passed (98)
+npm run test:ai -> codigo de salida 0
+
