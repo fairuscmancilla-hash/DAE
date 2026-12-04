@@ -1,12 +1,9 @@
 # Laboratorio 14 — Componentes de una aplicación de comercio electrónico
 
-**Estudiante:** Yajaira Mancilla  
-**Modalidad:** trabajo individual  
+**Estudiante:** Yajaira Cerrón Mancilla  
 **Curso:** Desarrollo de Aplicaciones Empresariales  
 **Docente:** Michael Montgomery Rosell  
-**Sección:** 4-C24-A  
-**Repositorio:** `https://github.com/fairuscmancilla-hash/DAE.git`  
-**Carpeta del laboratorio:** `Semana 14/`  
+**Sección:** 4-C24-B 
 **API:** `http://127.0.0.1:8003`  
 **Cliente:** `http://127.0.0.1:5175`
 
