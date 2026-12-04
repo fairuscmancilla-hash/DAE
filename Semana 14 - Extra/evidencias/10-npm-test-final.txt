@@ -5,30 +5,29 @@
 
  RUN  v3.2.7 C:/Users/Yajaira/Desktop/TECSUP/4 CICLO/DAE/DAE/Semana 14 - Extra
 
- ✓ src/test/validateOrder.test.js (25 tests) 20ms
- ✓ src/test/createOrder.test.js (12 tests) 24ms
- ✓ src/test/orderTotal.test.js (9 tests) 18ms
- ✓ src/test/useCheckout.test.jsx (18 tests) 167ms
- ✓ src/test/Catalog.test.jsx (7 tests) 1831ms
-   ✓ Catalog · el catálogo con sus filtros > muestra los ocho productos al empezar  430ms
-   ✓ Catalog · el catálogo con sus filtros > buscar por texto reduce la lista  352ms
- ✓ src/test/cli.test.js (6 tests) 1119ms
- ✓ src/test/filterProducts.test.js (10 tests) 17ms
- ✓ src/test/App.test.jsx (4 tests) 3204ms
-   ✓ App · la tienda de punta a punta > el carrito cuenta lo que se agrega, desde el catálogo y desde el detalle  860ms
-   ✓ App · la tienda de punta a punta > el carrito muestra el total provisional con el envío  333ms
-   ✓ App · la tienda de punta a punta > compra completa: el servidor crea el pedido y el carrito queda vacío  1751ms
- ✓ src/test/Checkout.test.jsx (7 tests) 7429ms
-   ✓ Checkout · el recorrido de la persona > muestra los errores del paso y no avanza  692ms
-   ✓ Checkout · el recorrido de la persona > Atrás conserva lo que se escribió  1462ms
-   ✓ Checkout · el recorrido de la persona > recorre los tres pasos, paga y muestra el pedido creado  1427ms
-   ✓ Checkout · el recorrido de la persona > mientras paga, el botón queda deshabilitado  1299ms
-   ✓ Checkout · el recorrido de la persona > un doble clic en Pagar envía un solo pedido  1247ms
-   ✓ Checkout · el recorrido de la persona > si el servidor rechaza el pedido, lo dice y deja reintentar  1229ms
+ ✓ src/test/orderTotal.test.js (9 tests) 16ms
+ ✓ src/test/validateOrder.test.js (25 tests) 18ms
+ ✓ src/test/createOrder.test.js (12 tests) 22ms
+ ✓ src/test/useCheckout.test.jsx (18 tests) 302ms
+ ✓ src/test/Catalog.test.jsx (7 tests) 1800ms
+   ✓ Catalog · el catálogo con sus filtros > muestra los ocho productos al empezar  479ms
+   ✓ Catalog · el catálogo con sus filtros > buscar por texto reduce la lista  400ms
+ ✓ src/test/cli.test.js (6 tests) 1144ms
+ ✓ src/test/filterProducts.test.js (10 tests) 10ms
+ ✓ src/test/App.test.jsx (4 tests) 3160ms
+   ✓ App · la tienda de punta a punta > el carrito cuenta lo que se agrega, desde el catálogo y desde el detalle  903ms
+   ✓ App · la tienda de punta a punta > compra completa: el servidor crea el pedido y el carrito queda vacío  1729ms
+ ✓ src/test/Checkout.test.jsx (7 tests) 7386ms
+   ✓ Checkout · el recorrido de la persona > muestra los errores del paso y no avanza  695ms
+   ✓ Checkout · el recorrido de la persona > Atrás conserva lo que se escribió  1477ms
+   ✓ Checkout · el recorrido de la persona > recorre los tres pasos, paga y muestra el pedido creado  1297ms
+   ✓ Checkout · el recorrido de la persona > mientras paga, el botón queda deshabilitado  1237ms
+   ✓ Checkout · el recorrido de la persona > un doble clic en Pagar envía un solo pedido  1272ms
+   ✓ Checkout · el recorrido de la persona > si el servidor rechaza el pedido, lo dice y deja reintentar  1305ms
 
  Test Files  9 passed (9)
       Tests  98 passed (98)
-   Start at  22:41:12
-   Duration  11.63s (transform 992ms, setup 6.15s, collect 3.05s, tests 13.83s, environment 15.55s, prepare 3.21s)
+   Start at  23:13:14
+   Duration  12.47s (transform 1.20s, setup 6.35s, collect 3.44s, tests 13.86s, environment 19.77s, prepare 4.12s)
 
 codigo de salida: 0

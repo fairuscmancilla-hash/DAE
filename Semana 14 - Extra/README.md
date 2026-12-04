@@ -123,5 +123,5 @@ AGENTS.md        el contrato del agente y las cuatro preguntas de revisión del 
 - `ENTREGABLE.md` y `ENTREGABLE.docx`: respuestas de los 19 pasos, la clasificación de los seis fallos, las cuatro preguntas por módulo y la tabla de uso de IA.
 - `evidencias/`: salidas de pruebas, validador y compuerta (antes y después), bitácora de arreglos de `src/ai/`, el diff rechazado y las capturas del recorrido de compra.
 - `tools/build_docx.py`: regenera el Word desde el Markdown (`python tools/build_docx.py`, requiere `python-docx`).
-- La tienda se renombró a **TecnoDAE — Tienda de tecnología** (encabezado, título y estilos; ninguna prueba depende del nombre).
+- La tienda se renombró a **TecnoDAE — Tienda de tecnología**, con estilo oscuro gamer (encabezado, título y `styles.css`; ninguna prueba depende del nombre ni de los estilos).
 - Resultado: `npm test` 98/98 y `npm run compuerta` ACEPTAR (0); `npm run test:ai` 98/98 y `npm run compuerta -- --origen ai` ACEPTAR (0).
