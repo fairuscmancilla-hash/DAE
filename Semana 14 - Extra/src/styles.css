@@ -34,6 +34,18 @@ header {
   flex-wrap: wrap;
 }
 
+.brand h1 {
+  margin: 0;
+}
+
+.brand p {
+  margin: 2px 0 0;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
 nav,
 .row,
 .filters {

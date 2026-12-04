@@ -22,6 +22,8 @@ Se partió del repositorio base del docente, guardado sin cambios en el primer c
 | `npm run compuerta -- --origen ai` | RECHAZAR, código 1 | **ACEPTAR, código 0** |
 | `npm run build` | — | correcto |
 
+**Nombre de la tienda.** El repositorio base la llamaba «Tienda DAE». Como el catálogo es de tecnología (teclados, ratones, monitores y audio), se renombró a **TecnoDAE — Tienda de tecnología**. El cambio toca solo el encabezado (`src/App.jsx`), el título de la pestaña (`index.html`) y dos reglas de espaciado (`src/styles.css`). Ninguna prueba depende del nombre: después del cambio, las 98 pruebas y las dos compuertas siguen en verde.
+
 ### Registro de trabajo
 
 El laboratorio lo realizó una sola estudiante. Se usó un agente de IA (Claude Code) bajo el contrato `AGENTS.md`; su uso se detalla en la sección 8.
@@ -601,6 +603,7 @@ Semana 14 - Extra/
 ├── src/
 │   ├── shop/                mis cinco módulos (filterProducts, validateOrder, orderTotal, createOrder, useCheckout)
 │   ├── ai/                  los cinco módulos de la IA, ya corregidos (un commit por arreglo)
+│   ├── App.jsx  styles.css  solo cambia el nombre de la tienda (TecnoDAE)
 │   ├── components/  lib/  data/  test/   (del docente, sin cambios)
 ├── evidencias/              salidas de pruebas, validador, compuerta, bitácora de arreglos y capturas
 └── tools/build_docx.py      genera ENTREGABLE.docx desde este Markdown

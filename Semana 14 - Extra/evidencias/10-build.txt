@@ -7,8 +7,8 @@ transforming...
 ✓ 42 modules transformed.
 rendering chunks...
 computing gzip size...
-dist/index.html                   0.43 kB │ gzip:  0.29 kB
-dist/assets/index--B4_bvoG.css    1.75 kB │ gzip:  0.79 kB
-dist/assets/index-B6VtlA53.js   235.19 kB │ gzip: 73.80 kB
-✓ built in 1.56s
+dist/index.html                   0.42 kB │ gzip:  0.28 kB
+dist/assets/index-adp39vSQ.css    1.81 kB │ gzip:  0.81 kB
+dist/assets/index-CvyOuKgG.js   235.29 kB │ gzip: 73.81 kB
+✓ built in 1.72s
 codigo de salida: 0

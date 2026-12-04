@@ -16,7 +16,10 @@ export default function App({ placeOrder = defaultPlaceOrder, catalog = PRODUCTS
   return (
     <div className="app">
       <header>
-        <h1>Tienda DAE</h1>
+        <div className="brand">
+          <h1>TecnoDAE</h1>
+          <p className="muted">Tienda de tecnología</p>
+        </div>
         <nav>
           <button type="button" onClick={() => setView({ name: "catalog" })}>
             Catálogo
