@@ -117,3 +117,10 @@ AGENTS.md        el contrato del agente y las cuatro preguntas de revisión del 
 | `npm run test:ai` | la versión de la IA (`src/ai/`) |
 | `npm run test:solutions` | las soluciones (`teacher/solutions/`; solo en la copia del docente) |
 | `npm run compuerta` | pruebas + replay de `pedidos/` y veredicto (`-- --origen ai` para la IA) |
+
+## Entrega de la estudiante
+
+- `ENTREGABLE.md` y `ENTREGABLE.docx`: respuestas de los 19 pasos, la clasificación de los seis fallos, las cuatro preguntas por módulo y la tabla de uso de IA.
+- `evidencias/`: salidas de pruebas, validador y compuerta (antes y después), bitácora de arreglos de `src/ai/`, el diff rechazado y las capturas del recorrido de compra.
+- `tools/build_docx.py`: regenera el Word desde el Markdown (`python tools/build_docx.py`, requiere `python-docx`).
+- Resultado: `npm test` 98/98 y `npm run compuerta` ACEPTAR (0); `npm run test:ai` 98/98 y `npm run compuerta -- --origen ai` ACEPTAR (0).
