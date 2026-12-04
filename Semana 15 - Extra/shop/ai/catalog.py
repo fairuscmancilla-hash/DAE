@@ -20,9 +20,17 @@ def search_products(q):
     return list(Product.objects.raw(sql))
 
 
+class IsStaffOrReadOnly(permissions.BasePermission):
+    """Fix 1: reading the catalog is public; creating products is only for staff (AllowAny opened writes too)."""
+
+    def has_permission(self, request, view):
+        if request.method in permissions.SAFE_METHODS:
+            return True
+        return bool(request.user and request.user.is_authenticated and request.user.is_staff)
+
+
 class ProductListCreateView(APIView):
-    # El catálogo es público, así que se abre la vista.
-    permission_classes = [permissions.AllowAny]
+    permission_classes = [IsStaffOrReadOnly]
 
     def get(self, request):
         return Response([product_dict(p) for p in search_products(request.query_params.get("q", ""))])
