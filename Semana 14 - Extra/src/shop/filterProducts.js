@@ -1,11 +1,20 @@
-// TODO (parte 1): filtrar el catálogo del cliente. Es una función PURA: no muta `products`.
+// Part 1: filter the client catalog. Pure function: it never mutates `products`.
 //
-//   query     texto que se busca en el nombre; sin distinguir mayúsculas y sin espacios en los bordes ("" no filtra)
-//   category  nombre de una categoría; "all" (o "") no filtra
-//   maxPrice  precio máximo en CÉNTIMOS, inclusive; null no filtra
+//   query     text searched in the name; case-insensitive and trimmed ("" does not filter)
+//   category  a category name; "all" (or "") does not filter
+//   maxPrice  maximum price in CENTS, inclusive; null does not filter
 //
-// Los tres filtros se COMBINAN: un producto aparece solo si cumple todos los que están activos.
-// Devuelve un arreglo nuevo con el orden original. Pista: src/test/filterProducts.test.js.
+// The three filters are COMBINED: a product is shown only if it passes every active filter.
+// Returns a new array that keeps the original order.
 export function filterProducts(products, { query = "", category = "all", maxPrice = null } = {}) {
-  return products;
+  const text = String(query ?? "").trim().toLowerCase();
+  const anyCategory = category === "all" || category === "" || category == null;
+  const anyPrice = maxPrice === null || maxPrice === undefined;
+
+  return products.filter((product) => {
+    const matchesText = text === "" || product.name.toLowerCase().includes(text);
+    const matchesCategory = anyCategory || product.category === category;
+    const matchesPrice = anyPrice || product.price <= maxPrice;
+    return matchesText && matchesCategory && matchesPrice;
+  });
 }
