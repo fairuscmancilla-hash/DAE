@@ -36,3 +36,9 @@ pruebas que fallan: 9 de 47 | hallazgos: 4 | veredicto: rechazar (codigo 1)
    [ALTO] IDOR GET /api/orders/<id>/
    [ALTO] XSS GET /api/products/<id>/reviews/
 
+=== Arreglo 4: el pedido solo para su dueno (shop/ai/orders.py:50, IDOR)
+pruebas que fallan: 8 de 47 | hallazgos: 3 | veredicto: rechazar (codigo 1)
+   [ALTO] SECRETO shop/ai/keys.py:6
+   [ALTO] XSS shop/ai/reviews.py:5
+   [ALTO] XSS GET /api/products/<id>/reviews/
+
